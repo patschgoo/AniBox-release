@@ -1,9 +1,9 @@
 {
-  "version": "1.37.0",
-  "file": "AniBox-1.37.0-windows.zip",
-  "sha256": "8bd2be75e14365ee599eadc4fbac1911f42bf3149632c96607f5e133cf928924",
-  "size": 13520950,
+  "version": "1.37.1",
+  "file": "AniBox-1.37.1-windows.zip",
+  "sha256": "46acf6f4c1422c530ddcf7fc2123dc019d604bed9658d34329ba8c9636e73f28",
+  "size": 13521086,
   "date": "2026-11-28",
-  "notes": "AniBox 1.37.0\n\n- Library → Tools → Review matches: every anime folder next to the MyAnimeList entry it's matched to. Your side shows your own poster, Plex's picture or a picture already in the folder, plus the files and the year. The entry's side shows its poster, titles, type, year and episodes, with \"year fits\" / \"episodes fit\" hints. Buttons: This match is right, Change match, Not on MyAnimeList.\n- After you confirm or change a match, AniBox asks whether to replace the show's saved info with that entry's info (Put the old info back undoes it). Locked shows are never changed.\n- Review info cards show the same side-by-side match.\n- Library → Filters → Match: Sure, Matched by hand, To check, Not matched.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.37.0/AniBox-1.37.0-windows.zip"
+  "notes": "AniBox 1.37.1\n\n- Review matches: the question whether to replace a show's saved info now only comes up when the show was matched before and has saved info. A show that wasn't matched just takes the new entry's info (locked shows still get nothing).",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.37.1/AniBox-1.37.1-windows.zip"
 }
