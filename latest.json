@@ -1,9 +1,9 @@
 {
-  "version": "1.35.1",
-  "file": "AniBox-1.35.1-windows.zip",
-  "sha256": "04ec94358304d500df983c6e3d7b7e95bf355940ae1f2d18a271ddccfa84be56",
-  "size": 13509587,
+  "version": "1.35.2",
+  "file": "AniBox-1.35.2-windows.zip",
+  "sha256": "53e3ac879dc26aaa5d278c89dcfea5fff91c76536b143f873b56ce5d6778e267",
+  "size": 13510722,
   "date": "2026-11-28",
-  "notes": "- Menus such as Library → Tools stay inside the window when the toolbar wraps onto two lines.\n- A match that AniList or Kitsu confirm by the same name now counts as certain for info files and locks too (before, Check matches was empty while the info files said \"match not certain\").",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.35.1/AniBox-1.35.1-windows.zip"
+  "notes": "- Switch a Plex library / New library: for a TV library AniBox now offers \"Plex NFO Series\" first (before, \"Plex NFO Movie\" could come first).\n- Info files for films: in a movie library (a Movies library, or an anime library of only movies, one per folder) each film gets its own `<video name>.nfo` in the movie format that \"Plex NFO Movie\" reads, instead of tvshow.nfo + an episode file. AniBox's own earlier episode file there is updated to the movie format.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.35.2/AniBox-1.35.2-windows.zip"
 }
