@@ -1,9 +1,9 @@
 {
-  "version": "1.35.2",
-  "file": "AniBox-1.35.2-windows.zip",
-  "sha256": "53e3ac879dc26aaa5d278c89dcfea5fff91c76536b143f873b56ce5d6778e267",
-  "size": 13510722,
+  "version": "1.36.0",
+  "file": "AniBox-1.36.0-windows.zip",
+  "sha256": "9bbd2ca3a947dbd298338bdbca287942ba7d588417fbd42610d7eb2b15e66213",
+  "size": 13513155,
   "date": "2026-11-28",
-  "notes": "- Switch a Plex library / New library: for a TV library AniBox now offers \"Plex NFO Series\" first (before, \"Plex NFO Movie\" could come first).\n- Info files for films: in a movie library (a Movies library, or an anime library of only movies, one per folder) each film gets its own `<video name>.nfo` in the movie format that \"Plex NFO Movie\" reads, instead of tvshow.nfo + an episode file. AniBox's own earlier episode file there is updated to the movie format.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.35.2/AniBox-1.35.2-windows.zip"
+  "notes": "- Move shows to another library: shows you checked in Review info can move too (\"Only the shows I checked\"). Their info files are written first, in the kind the target's Plex library reads (a film's own file for a Plex movie library, series files for a TV library), and move along with the folder. AniBox warns when no Plex library over the target uses an NFO agent.\n- Switch a Plex library to info files: \"Add to AniBox's list\" for a Plex library you made yourself with an NFO agent. \"Ready X of Y\" and \"Show Plex the ready shows\" then work for it. Undo only takes it off the list; the Plex library stays.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.36.0/AniBox-1.36.0-windows.zip"
 }
