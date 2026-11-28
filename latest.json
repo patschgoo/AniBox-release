@@ -1,9 +1,9 @@
 {
-  "version": "1.34.0",
-  "file": "AniBox-1.34.0-windows.zip",
-  "sha256": "62a1e93ba650df67a63f026d4f9f5164b8c7afab8dd6cc3daad9137369ff15b7",
-  "size": 13507503,
+  "version": "1.35.0",
+  "file": "AniBox-1.35.0-windows.zip",
+  "sha256": "258c9ea5e3d13d1d7222cc0c10008e90eb519543cc5570117810a4244b829f73",
+  "size": 13509302,
   "date": "2026-11-28",
-  "notes": "AniBox 1.34.0\n\n- The phone app gets more from the PC: badges, banners, episode pictures and descriptions, openings and endings, lock state, and your profiles without a PIN (kids profiles with their shows).\n- Check my setup shows the phone details: how old the PC's progress file is, and each phone's last update.\n- The AniBox window sends a page safety rule (Content-Security-Policy), so it can't be shown inside another page.\n- Switch a Plex library to info files: the check notes shows with episode numbers of 100 or more.\n- Goes with AniBox for Android 0.3.0 (Play on TV through CastApp, the Shield's own drives, downloads, profiles).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.34.0/AniBox-1.34.0-windows.zip"
+  "notes": "Fixes from the second review:\n- Undoing a copied import keeps the copy when the original is gone or changed.\n- Profiles with a PIN stay on the PC: the phone app gets neither their shows nor their progress; phone lines from unknown profiles are skipped (Check my setup says how many).\n- Any later play clears a hand-made \"not watched\" mark; the backup carries those marks and no longer contains your TMDB/OMDb keys.\n- Quit and Update now wait while a move, scan or subtitle job runs.\n- Move or rename refuses another show's folder or a folder that already exists.\n- Undo of \"Watched marks to Plex\" leaves episodes you watched in Plex since.\n- The phone sync checks less often when nothing changes.\nPhone app 0.3.1 and CastApp 4.4.2 were released with this version.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.35.0/AniBox-1.35.0-windows.zip"
 }
