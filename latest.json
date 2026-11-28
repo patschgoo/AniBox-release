@@ -1,9 +1,9 @@
 {
-  "version": "1.36.0",
-  "file": "AniBox-1.36.0-windows.zip",
-  "sha256": "9bbd2ca3a947dbd298338bdbca287942ba7d588417fbd42610d7eb2b15e66213",
-  "size": 13513155,
+  "version": "1.37.0",
+  "file": "AniBox-1.37.0-windows.zip",
+  "sha256": "8bd2be75e14365ee599eadc4fbac1911f42bf3149632c96607f5e133cf928924",
+  "size": 13520950,
   "date": "2026-11-28",
-  "notes": "- Move shows to another library: shows you checked in Review info can move too (\"Only the shows I checked\"). Their info files are written first, in the kind the target's Plex library reads (a film's own file for a Plex movie library, series files for a TV library), and move along with the folder. AniBox warns when no Plex library over the target uses an NFO agent.\n- Switch a Plex library to info files: \"Add to AniBox's list\" for a Plex library you made yourself with an NFO agent. \"Ready X of Y\" and \"Show Plex the ready shows\" then work for it. Undo only takes it off the list; the Plex library stays.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.36.0/AniBox-1.36.0-windows.zip"
+  "notes": "AniBox 1.37.0\n\n- Library → Tools → Review matches: every anime folder next to the MyAnimeList entry it's matched to. Your side shows your own poster, Plex's picture or a picture already in the folder, plus the files and the year. The entry's side shows its poster, titles, type, year and episodes, with \"year fits\" / \"episodes fit\" hints. Buttons: This match is right, Change match, Not on MyAnimeList.\n- After you confirm or change a match, AniBox asks whether to replace the show's saved info with that entry's info (Put the old info back undoes it). Locked shows are never changed.\n- Review info cards show the same side-by-side match.\n- Library → Filters → Match: Sure, Matched by hand, To check, Not matched.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.37.0/AniBox-1.37.0-windows.zip"
 }
