@@ -1,9 +1,9 @@
 {
-  "version": "1.35.0",
-  "file": "AniBox-1.35.0-windows.zip",
-  "sha256": "258c9ea5e3d13d1d7222cc0c10008e90eb519543cc5570117810a4244b829f73",
-  "size": 13509302,
+  "version": "1.35.1",
+  "file": "AniBox-1.35.1-windows.zip",
+  "sha256": "04ec94358304d500df983c6e3d7b7e95bf355940ae1f2d18a271ddccfa84be56",
+  "size": 13509587,
   "date": "2026-11-28",
-  "notes": "Fixes from the second review:\n- Undoing a copied import keeps the copy when the original is gone or changed.\n- Profiles with a PIN stay on the PC: the phone app gets neither their shows nor their progress; phone lines from unknown profiles are skipped (Check my setup says how many).\n- Any later play clears a hand-made \"not watched\" mark; the backup carries those marks and no longer contains your TMDB/OMDb keys.\n- Quit and Update now wait while a move, scan or subtitle job runs.\n- Move or rename refuses another show's folder or a folder that already exists.\n- Undo of \"Watched marks to Plex\" leaves episodes you watched in Plex since.\n- The phone sync checks less often when nothing changes.\nPhone app 0.3.1 and CastApp 4.4.2 were released with this version.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.35.0/AniBox-1.35.0-windows.zip"
+  "notes": "- Menus such as Library → Tools stay inside the window when the toolbar wraps onto two lines.\n- A match that AniList or Kitsu confirm by the same name now counts as certain for info files and locks too (before, Check matches was empty while the info files said \"match not certain\").",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.35.1/AniBox-1.35.1-windows.zip"
 }
