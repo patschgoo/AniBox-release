@@ -1,9 +1,9 @@
 {
-  "version": "1.38.0",
-  "file": "AniBox-1.38.0-windows.zip",
-  "sha256": "97d53b9d10349a46fed645cfe0af7ac149cef3bf092abe95a6b7d332b1ab813f",
-  "size": 13533142,
+  "version": "1.39.0",
+  "file": "AniBox-1.39.0-windows.zip",
+  "sha256": "a06af02f2f1b4e2d49941424d2d7f23f3c53c1f156e9506db1b288a142e36e6a",
+  "size": 13547619,
   "date": "2026-11-29",
-  "notes": "Only approved shows in your new Plex libraries with info files: under Settings → Show info → Your new libraries, \"Only approved shows …\" keeps shows you haven't checked (and unsure matches without info files) out of that library with a small .plexignore file AniBox writes. Your old libraries keep every show, no video file is moved, and \"Show Plex the ready shows\" lets shows in once you approve them, with their watched marks. Undo in the History.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.38.0/AniBox-1.38.0-windows.zip"
+  "notes": "One Review page instead of two (Library → Tools → Review): a short list of shows on the left, the picked show on the right. Approve confirms the match and the info in one step and jumps to the next show. Tick many and approve them together, with keys for everything (press ? on the page). Easier comparing: your poster next to MyAnimeList's, a line-by-line table with ticks, an episode strip that shows missing files, other entries the folder could be, and descriptions in full with changed words marked. A Later pile for tricky shows, progress per library, and Undo for every approval.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.39.0/AniBox-1.39.0-windows.zip"
 }
