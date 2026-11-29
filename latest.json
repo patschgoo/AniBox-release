@@ -1,9 +1,9 @@
 {
-  "version": "1.44.0",
-  "file": "AniBox-1.44.0-windows.zip",
-  "sha256": "a5f3a8160a61482c89d2b82448cc44c140c66901741573e0a581507bb2587ee2",
-  "size": 13609330,
+  "version": "1.46.0",
+  "file": "AniBox-1.46.0-windows.zip",
+  "sha256": "1c4342423619ea8749a49be4d07fc9b313cd82fa540f3b3657d15b9d872930bb",
+  "size": 13653958,
   "date": "2026-11-29",
-  "notes": "Where to watch: a show's page lists the streaming services in your country that have it (Crunchyroll, Netflix, Disney+, Prime Video, Plex and others), as buttons that open the service. Settings → Where to watch: switch it on, pick the country and tick your services (needs your TMDB key). Also: episodes that aren't on your drives with 'I watched these elsewhere', a Library filter, search finds shows you don't have, and 'Now on your services' on Home.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.44.0/AniBox-1.44.0-windows.zip"
+  "notes": "Channel breaks and a retro look: your channels can have ad breaks in the middle of episodes and between shows (the next show still starts on time), with your own ads, bumpers, station IDs and pictures from one clips folder (Channels → Your clips, Pick files … copies them in). Per channel: pausing allowed, a pause screen or no pause (Back to live catches up), skip openings and endings, a logo in the corner, Up next, an old TV look, off-air screens, sign-on/sign-off clips, a late-night block and Coming up teasers. PC player only for now.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.46.0/AniBox-1.46.0-windows.zip"
 }
