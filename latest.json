@@ -1,9 +1,9 @@
 {
-  "version": "1.46.0",
-  "file": "AniBox-1.46.0-windows.zip",
-  "sha256": "1c4342423619ea8749a49be4d07fc9b313cd82fa540f3b3657d15b9d872930bb",
-  "size": 13653958,
+  "version": "1.47.0",
+  "file": "AniBox-1.47.0-windows.zip",
+  "sha256": "cf1949a4e05c7a4e07287f5ce96e2f6e3b5c26b73c2baa7cd25418e087adcd0d",
+  "size": 13659501,
   "date": "2026-11-29",
-  "notes": "Channel breaks and a retro look: your channels can have ad breaks in the middle of episodes and between shows (the next show still starts on time), with your own ads, bumpers, station IDs and pictures from one clips folder (Channels → Your clips, Pick files … copies them in). Per channel: pausing allowed, a pause screen or no pause (Back to live catches up), skip openings and endings, a logo in the corner, Up next, an old TV look, off-air screens, sign-on/sign-off clips, a late-night block and Coming up teasers. PC player only for now.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.46.0/AniBox-1.46.0-windows.zip"
+  "notes": "TV check for the whole library (Settings → TV check for the whole library): AniBox reads what every episode file holds and counts what the Shield and your TVs can't play as it is, per library and per channel: Hi10P/AV1 picture (needs a TV copy), DTS/TrueHD sound (converted while playing), sound Plex Live TV can't take (the Shield converts it), Japanese sound with subtitles (these don't show in Plex Live TV) and files with only picture subtitles. Read-only, with example shows and a CSV.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.47.0/AniBox-1.47.0-windows.zip"
 }
