@@ -1,9 +1,9 @@
 {
-  "version": "1.41.1",
-  "file": "AniBox-1.41.1-windows.zip",
-  "sha256": "4fd3b8814bf83decf1dfedeeeaa41fe2e7cdb72b33a048b4074f10cc5e63ee72",
-  "size": 13554369,
+  "version": "1.41.3",
+  "file": "AniBox-1.41.3-windows.zip",
+  "sha256": "16f3077892ff674845c7ef54e57a5f1eca40ae13e8db410f15280a97860721e2",
+  "size": 13554801,
   "date": "2026-11-29",
-  "notes": "AniBox 1.41.1: the phone and TV app (Android 0.13.0) can now write info files for Plex on the Shield's own drives. This version tells it which episodes you locked by hand, so it leaves those alone. Nothing else changes on the PC.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.41.1/AniBox-1.41.1-windows.zip"
+  "notes": "AniBox 1.41.3: the phone/TV app now gets your collections (pinned ones show as rows on its Home) and your TV channels with their schedule, so the Shield can keep airing them while the PC is off (needs AniBox for Android 0.15.0 for channels). Nothing else changes on the PC.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.41.3/AniBox-1.41.3-windows.zip"
 }
