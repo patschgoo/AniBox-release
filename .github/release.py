@@ -107,6 +107,15 @@ def realign_tags(ref="origin/main"):
         print(f"{tag}: moved to {match[:7]} on main")
 
 
+def older_than_main(version):
+    """True when main's latest.json already names a newer version (an older upload arrived late)."""
+    try:
+        on_main = json.loads(git("show", "origin/main:latest.json"))
+    except (SystemExit, ValueError):
+        return False
+    return bool(on_main.get("version")) and vkey(version) < vkey(on_main["version"])
+
+
 def main():
     found = zips_in_history()
     head = git("rev-parse", "HEAD")
@@ -120,7 +129,7 @@ def main():
     with tempfile.TemporaryDirectory() as work:
         for version in sorted(found, key=vkey):  # oldest first, so the newest ends up as "Latest"
             commit, name = found[version]
-            make_release(version, commit, name, main_sha, version == newest, work)
+            make_release(version, commit, name, main_sha, version == newest and not older_than_main(version), work)
 
     # main: latest.json pointing at the release, the README, and no zips in the folder
     uploading = BRANCH.startswith("upload/")
@@ -149,6 +158,10 @@ def main():
         print("main updated: latest.json points at the release; no zips in the folder")
     else:
         print("main already up to date")
+    # GitHub's "Latest" follows main's latest.json, so an older upload (made after a newer one) never takes it
+    if man.get("version") and release_exists("v" + man["version"]):
+        run("gh", "release", "edit", "v" + man["version"], "--repo", REPO, "--latest")
+        print(f"v{man['version']} is the Latest release")
     if uploading:
         git("push", "origin", "--delete", BRANCH)
         print(f"{BRANCH} deleted")
