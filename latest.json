@@ -1,9 +1,9 @@
 {
-  "version": "1.39.0",
-  "file": "AniBox-1.39.0-windows.zip",
-  "sha256": "a06af02f2f1b4e2d49941424d2d7f23f3c53c1f156e9506db1b288a142e36e6a",
-  "size": 13547619,
+  "version": "1.40.0",
+  "file": "AniBox-1.40.0-windows.zip",
+  "sha256": "670302fc8d04588ca13a7dda4bd8f932b9afd63faed9ef9154a5645f850a0e90",
+  "size": 13549835,
   "date": "2026-11-29",
-  "notes": "One Review page instead of two (Library → Tools → Review): a short list of shows on the left, the picked show on the right. Approve confirms the match and the info in one step and jumps to the next show. Tick many and approve them together, with keys for everything (press ? on the page). Easier comparing: your poster next to MyAnimeList's, a line-by-line table with ticks, an episode strip that shows missing files, other entries the folder could be, and descriptions in full with changed words marked. A Later pile for tricky shows, progress per library, and Undo for every approval.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.39.0/AniBox-1.39.0-windows.zip"
+  "notes": "Decide on the phone or TV: what you pick there in Review, Match and lock or Locks per library (AniBox for Android 0.10.0) now reaches AniBox here the next time it runs, with the same rules (a show that asks first changes only with its own yes). Profiles with a PIN can now be used on the phone and TV too: the app asks for the PIN (Settings → Phone app → Profiles with a PIN on the phone and TV, on by default).",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.40.0/AniBox-1.40.0-windows.zip"
 }
