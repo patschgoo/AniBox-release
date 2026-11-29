@@ -1,9 +1,9 @@
 {
-  "version": "1.37.2",
-  "file": "AniBox-1.37.2-windows.zip",
-  "sha256": "a78961f6e598ebad6c46709bc17446465be35cda9320967e1cc402dbda8bf7b9",
-  "size": 13521710,
+  "version": "1.38.0",
+  "file": "AniBox-1.38.0-windows.zip",
+  "sha256": "97d53b9d10349a46fed645cfe0af7ac149cef3bf092abe95a6b7d332b1ab813f",
+  "size": 13533142,
   "date": "2026-11-29",
-  "notes": "Films: a library is a film library when a Plex movie library with info files reads it, or when its folders hold one video each and most are movies. AniBox's own episode-style info files there become movie files (for Plex NFO Movie). The list of libraries that get info files after each scan now keeps every library you wrote for.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.37.2/AniBox-1.37.2-windows.zip"
+  "notes": "Only approved shows in your new Plex libraries with info files: under Settings → Show info → Your new libraries, \"Only approved shows …\" keeps shows you haven't checked (and unsure matches without info files) out of that library with a small .plexignore file AniBox writes. Your old libraries keep every show, no video file is moved, and \"Show Plex the ready shows\" lets shows in once you approve them, with their watched marks. Undo in the History.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.38.0/AniBox-1.38.0-windows.zip"
 }
