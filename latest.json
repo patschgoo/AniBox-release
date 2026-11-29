@@ -1,9 +1,9 @@
 {
-  "version": "1.43.0",
-  "file": "AniBox-1.43.0-windows.zip",
-  "sha256": "fee03036c2e9c881633c74ffac32b7d1a2463d61463cb5ec2b10c8072834f932",
-  "size": 13587789,
+  "version": "1.44.0",
+  "file": "AniBox-1.44.0-windows.zip",
+  "sha256": "a5f3a8160a61482c89d2b82448cc44c140c66901741573e0a581507bb2587ee2",
+  "size": 13609330,
   "date": "2026-11-29",
-  "notes": "Help inside AniBox, in English and German: a Help tab with short how-to topics, a ? button on every page with Take me there and Show me, dotted words explained when you point at them, and Getting started plus what's new on Home.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.43.0/AniBox-1.43.0-windows.zip"
+  "notes": "Where to watch: a show's page lists the streaming services in your country that have it (Crunchyroll, Netflix, Disney+, Prime Video, Plex and others), as buttons that open the service. Settings → Where to watch: switch it on, pick the country and tick your services (needs your TMDB key). Also: episodes that aren't on your drives with 'I watched these elsewhere', a Library filter, search finds shows you don't have, and 'Now on your services' on Home.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.44.0/AniBox-1.44.0-windows.zip"
 }
