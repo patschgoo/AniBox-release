@@ -1,9 +1,9 @@
 {
-  "version": "1.47.0",
-  "file": "AniBox-1.47.0-windows.zip",
-  "sha256": "cf1949a4e05c7a4e07287f5ce96e2f6e3b5c26b73c2baa7cd25418e087adcd0d",
-  "size": 13659501,
+  "version": "1.48.0",
+  "file": "AniBox-1.48.0-windows.zip",
+  "sha256": "8a5e71c3919229a416eda33ca0be754206840e0247377cf25ca70c2000973651",
+  "size": 13661210,
   "date": "2026-11-29",
-  "notes": "TV check for the whole library (Settings → TV check for the whole library): AniBox reads what every episode file holds and counts what the Shield and your TVs can't play as it is, per library and per channel: Hi10P/AV1 picture (needs a TV copy), DTS/TrueHD sound (converted while playing), sound Plex Live TV can't take (the Shield converts it), Japanese sound with subtitles (these don't show in Plex Live TV) and files with only picture subtitles. Read-only, with example shows and a CSV.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.47.0/AniBox-1.47.0-windows.zip"
+  "notes": "Channel breaks on the Shield: AniBox now puts your channels' break options and the clips they use into the sync folder, so AniBox for Android 0.20.0 plays the breaks, your clips, the pause rules with Back to live and the retro look on the TV while this PC is off.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.48.0/AniBox-1.48.0-windows.zip"
 }
