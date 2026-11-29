@@ -1,9 +1,9 @@
 {
-  "version": "1.41.3",
-  "file": "AniBox-1.41.3-windows.zip",
-  "sha256": "16f3077892ff674845c7ef54e57a5f1eca40ae13e8db410f15280a97860721e2",
-  "size": 13554801,
+  "version": "1.43.0",
+  "file": "AniBox-1.43.0-windows.zip",
+  "sha256": "fee03036c2e9c881633c74ffac32b7d1a2463d61463cb5ec2b10c8072834f932",
+  "size": 13587789,
   "date": "2026-11-29",
-  "notes": "AniBox 1.41.3: the phone/TV app now gets your collections (pinned ones show as rows on its Home) and your TV channels with their schedule, so the Shield can keep airing them while the PC is off (needs AniBox for Android 0.15.0 for channels). Nothing else changes on the PC.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.41.3/AniBox-1.41.3-windows.zip"
+  "notes": "Help inside AniBox, in English and German: a Help tab with short how-to topics, a ? button on every page with Take me there and Show me, dotted words explained when you point at them, and Getting started plus what's new on Home.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.43.0/AniBox-1.43.0-windows.zip"
 }
