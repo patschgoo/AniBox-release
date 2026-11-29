@@ -1,9 +1,9 @@
 {
-  "version": "1.40.0",
-  "file": "AniBox-1.40.0-windows.zip",
-  "sha256": "670302fc8d04588ca13a7dda4bd8f932b9afd63faed9ef9154a5645f850a0e90",
-  "size": 13549835,
+  "version": "1.41.0",
+  "file": "AniBox-1.41.0-windows.zip",
+  "sha256": "9b745a2ce88495efaa22df7bfcd66196e218bf655a496e86d2a40d4529458e64",
+  "size": 13554285,
   "date": "2026-11-29",
-  "notes": "Decide on the phone or TV: what you pick there in Review, Match and lock or Locks per library (AniBox for Android 0.10.0) now reaches AniBox here the next time it runs, with the same rules (a show that asks first changes only with its own yes). Profiles with a PIN can now be used on the phone and TV too: the app asks for the PIN (Settings → Phone app → Profiles with a PIN on the phone and TV, on by default).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.40.0/AniBox-1.40.0-windows.zip"
+  "notes": "The design check in the window: a show AniBox can't match offers its ways out right on its page; episodes are one line each and season folders fold; cards say Series and '5 of 12', twin titles show their library, franchise cards say what you have and what's missing; Home rows have arrows and See all; tool pages share one centred shape with a path line; the Tools menu has two groups and Check matches is part of Review.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.41.0/AniBox-1.41.0-windows.zip"
 }
