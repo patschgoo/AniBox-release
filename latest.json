@@ -1,9 +1,9 @@
 {
-  "version": "1.41.0",
-  "file": "AniBox-1.41.0-windows.zip",
-  "sha256": "9b745a2ce88495efaa22df7bfcd66196e218bf655a496e86d2a40d4529458e64",
-  "size": 13554285,
+  "version": "1.41.1",
+  "file": "AniBox-1.41.1-windows.zip",
+  "sha256": "4fd3b8814bf83decf1dfedeeeaa41fe2e7cdb72b33a048b4074f10cc5e63ee72",
+  "size": 13554369,
   "date": "2026-11-29",
-  "notes": "The design check in the window: a show AniBox can't match offers its ways out right on its page; episodes are one line each and season folders fold; cards say Series and '5 of 12', twin titles show their library, franchise cards say what you have and what's missing; Home rows have arrows and See all; tool pages share one centred shape with a path line; the Tools menu has two groups and Check matches is part of Review.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.41.0/AniBox-1.41.0-windows.zip"
+  "notes": "AniBox 1.41.1: the phone and TV app (Android 0.13.0) can now write info files for Plex on the Shield's own drives. This version tells it which episodes you locked by hand, so it leaves those alone. Nothing else changes on the PC.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.41.1/AniBox-1.41.1-windows.zip"
 }
