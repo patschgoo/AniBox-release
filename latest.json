@@ -1,9 +1,9 @@
 {
-  "version": "1.37.1",
-  "file": "AniBox-1.37.1-windows.zip",
-  "sha256": "46acf6f4c1422c530ddcf7fc2123dc019d604bed9658d34329ba8c9636e73f28",
-  "size": 13521086,
-  "date": "2026-11-28",
-  "notes": "AniBox 1.37.1\n\n- Review matches: the question whether to replace a show's saved info now only comes up when the show was matched before and has saved info. A show that wasn't matched just takes the new entry's info (locked shows still get nothing).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.37.1/AniBox-1.37.1-windows.zip"
+  "version": "1.37.2",
+  "file": "AniBox-1.37.2-windows.zip",
+  "sha256": "a78961f6e598ebad6c46709bc17446465be35cda9320967e1cc402dbda8bf7b9",
+  "size": 13521710,
+  "date": "2026-11-29",
+  "notes": "Films: a library is a film library when a Plex movie library with info files reads it, or when its folders hold one video each and most are movies. AniBox's own episode-style info files there become movie files (for Plex NFO Movie). The list of libraries that get info files after each scan now keeps every library you wrote for.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.37.2/AniBox-1.37.2-windows.zip"
 }
