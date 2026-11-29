@@ -1,9 +1,9 @@
 {
-  "version": "1.48.1",
-  "file": "AniBox-1.48.1-windows.zip",
-  "sha256": "7640bead3878a98de2ad2dcfaae94e61853b373930eca617583d471db4089b42",
-  "size": 13662781,
+  "version": "1.49.0",
+  "file": "AniBox-1.49.0-windows.zip",
+  "sha256": "9f20fab62677e5c0bd496f1d09bf0998d8851d694661d4424097985ab9768190",
+  "size": 13706777,
   "date": "2026-11-29",
-  "notes": "Home and Tailscale address for the phone app: the phone code and the sync folder now also carry the Tailscale address of the device that holds your files (when the Shield wrote it there, or this PC's Tailscale knows that device). The phone tries both and uses whichever answers. Needs AniBox for Android 0.22.0.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.48.1/AniBox-1.48.1-windows.zip"
+  "notes": "Fixes from the last review before your first device test: the retro channel look goes away after leaving a channel, MP4 subtitles and DLNA TVs work with live sound conversion, kids profiles see less, faster TV starts. New: Settings → Accounts (all sign-ins in one place), a Plex wizard, one TV check with Test this TV, Careful/Normal lock presets, sample files to try AniBox, and a note when online sources can't be reached. Pairs with AniBox for Android 0.23.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.49.0/AniBox-1.49.0-windows.zip"
 }
