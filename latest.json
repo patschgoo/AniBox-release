@@ -1,9 +1,9 @@
 {
-  "version": "1.48.0",
-  "file": "AniBox-1.48.0-windows.zip",
-  "sha256": "8a5e71c3919229a416eda33ca0be754206840e0247377cf25ca70c2000973651",
-  "size": 13661210,
+  "version": "1.48.1",
+  "file": "AniBox-1.48.1-windows.zip",
+  "sha256": "7640bead3878a98de2ad2dcfaae94e61853b373930eca617583d471db4089b42",
+  "size": 13662781,
   "date": "2026-11-29",
-  "notes": "Channel breaks on the Shield: AniBox now puts your channels' break options and the clips they use into the sync folder, so AniBox for Android 0.20.0 plays the breaks, your clips, the pause rules with Back to live and the retro look on the TV while this PC is off.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.48.0/AniBox-1.48.0-windows.zip"
+  "notes": "Home and Tailscale address for the phone app: the phone code and the sync folder now also carry the Tailscale address of the device that holds your files (when the Shield wrote it there, or this PC's Tailscale knows that device). The phone tries both and uses whichever answers. Needs AniBox for Android 0.22.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.48.1/AniBox-1.48.1-windows.zip"
 }
