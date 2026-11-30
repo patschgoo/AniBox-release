@@ -1,9 +1,9 @@
 {
-  "version": "1.58.0",
-  "file": "AniBox-1.58.0-windows.zip",
-  "sha256": "3a5fe4ecc7ff194bf0b348084c158c7c78fe683264d7dc5a68b95bc5c5602cad",
-  "size": 13910980,
+  "version": "1.59.0",
+  "file": "AniBox-1.59.0-windows.zip",
+  "sha256": "db8090c34f52395f43f3ab1cb3bd96537a6dd45ba0d51a2f3a0ef462ab33a3cf",
+  "size": 13918473,
   "date": "2026-11-30",
-  "notes": "Surprise me: in the Library and on Home, pick one or more libraries (or All libraries), say whether shows you already watched may come up, and get one show at random. Then Play, Show info or Re-roll. Kids profiles only get their own shows.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.58.0/AniBox-1.58.0-windows.zip"
+  "notes": "Settings → Phone lists the AniBox apps open on your Wi-Fi (the Shield, your phones). Use its library takes the Shield's sync folder without typing a path, and the phone app can find this PC or type its 6-digit code. Turn off Show this PC to my other devices to stay hidden.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.59.0/AniBox-1.59.0-windows.zip"
 }
