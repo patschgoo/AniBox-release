@@ -1,9 +1,9 @@
 {
-  "version": "1.49.1",
-  "file": "AniBox-1.49.1-windows.zip",
-  "sha256": "79dcad6e38e408a779a454e634066951af9f5d074a85cc939d66f8bebd5812ed",
-  "size": 13707657,
-  "date": "2026-11-29",
-  "notes": "Where to watch on the phone and TV: AniBox now writes your Where to watch picks (country, your services, only mine, rent and buy) and each show's TMDB link into the phone app's sync folder, so AniBox for Android 0.25.0 uses the same picks. Your TMDB key stays on the PC.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.49.1/AniBox-1.49.1-windows.zip"
+  "version": "1.50.0",
+  "file": "AniBox-1.50.0-windows.zip",
+  "sha256": "04b1fb45e08d63662bc09b39977389e793fd073fc2c8cffc25e33b6115862ecb",
+  "size": 13847471,
+  "date": "2026-11-30",
+  "notes": "The window in German (Settings → AniBox → Look → Language), a light theme, bigger text and Simple mode. Discover: this season's anime, Because you watched and Your year in anime. First test: a step-by-step check of your own setup with one report. Openings without chapters from AniSkip (optional) and Anime4K for a sharper picture per show. CastApp TV: the next episode starts without a pause, every subtitle file goes along, and you choose the subtitle size, colour and background. A sleeping or unplugged drive keeps its shows (Drive off), and Home warns when a drive is nearly full.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.50.0/AniBox-1.50.0-windows.zip"
 }
