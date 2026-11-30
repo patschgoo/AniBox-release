@@ -1,9 +1,9 @@
 {
-  "version": "1.56.0",
-  "file": "AniBox-1.56.0-windows.zip",
-  "sha256": "5373f5e036f95af969a67a05572d80db1e5cc3cb9bad8c4b701a7bfad9207fab",
-  "size": 13899980,
+  "version": "1.57.0",
+  "file": "AniBox-1.57.0-windows.zip",
+  "sha256": "8d932c3e3f341942f4ce099875ead9e331e31d17a67c5eec24848770545831ed",
+  "size": 13904536,
   "date": "2026-11-30",
-  "notes": "The phone and TV app catch up: your profile's look (photo, frame, banner, colour) and greeting go to the phone and Shield, and titles per show, collections and hiding shows from a kids profile can now be changed on the phone. A new switch in Settings → Phone keeps profile pictures off the phone.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.56.0/AniBox-1.56.0-windows.zip"
+  "notes": "More like this: a show's page now ends with shows AniList's viewers recommend, the ones on your drives first. A switch picks All, On my server, New to me, or Server + my services (also what's included on a streaming service you ticked in Settings → Where to watch). AniBox remembers your pick.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.57.0/AniBox-1.57.0-windows.zip"
 }
