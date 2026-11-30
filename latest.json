@@ -1,9 +1,9 @@
 {
-  "version": "1.52.0",
-  "file": "AniBox-1.52.0-windows.zip",
-  "sha256": "f11869a2f7f32e6966926ad47994d0cb8324dcd07a9aa1d2a698d10d05e31e4d",
-  "size": 13867953,
+  "version": "1.53.0",
+  "file": "AniBox-1.53.0-windows.zip",
+  "sha256": "895e3a090dc23c369b5130a2584a87be67e2e76be234be975e1205f418460f1a",
+  "size": 13876399,
   "date": "2026-11-30",
-  "notes": "Two subtitle languages at once: a second language at the top, with a one/two switch in the player and the Play on TV bar (Settings → Second subtitle language). Movie night: friends on your home Wi-Fi scan a QR code, add episodes to one shared queue and, if you allow it, use the remote (Settings → Movie night).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.52.0/AniBox-1.52.0-windows.zip"
+  "notes": "Pick the title of several shows at once: tick shows in the Library and switch between Romaji, English, German and the library's title in the bar at the bottom (also on a show's page, and Filters → Title). The original title in the info files for Plex is now romaji, never Japanese script.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.53.0/AniBox-1.53.0-windows.zip"
 }
