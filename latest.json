@@ -1,9 +1,9 @@
 {
-  "version": "1.54.0",
-  "file": "AniBox-1.54.0-windows.zip",
-  "sha256": "6222f12388f225288263061a9d8c4eb21ec1fe8aeb90814bfbabf355fdb1a8d9",
-  "size": 13888465,
+  "version": "1.55.0",
+  "file": "AniBox-1.55.0-windows.zip",
+  "sha256": "86204baaaa0f814bdf67dbaa3af26461077e94cc1e9540a40ed33478f07d756f",
+  "size": 13897519,
   "date": "2026-11-30",
-  "notes": "Do more with the shows you select: the bar at the bottom of the Library now also locks, marks watched or unwatched, writes info files for just those shows (preview first), adds them to a collection or channel, opens Review with only them, hides them from a kids profile and shows which lack subtitles.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.54.0/AniBox-1.54.0-windows.zip"
+  "notes": "Your own profile page (the avatar at the top right): a photo, a frame (your colour, gold, frost or none), a banner (a preset or your own picture) and a few numbers. Your profile's colour can colour the whole window while you're watching, and Home greets you by name. Ideas from Frostbox.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.55.0/AniBox-1.55.0-windows.zip"
 }
