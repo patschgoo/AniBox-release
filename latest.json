@@ -1,9 +1,9 @@
 {
-  "version": "1.59.0",
-  "file": "AniBox-1.59.0-windows.zip",
-  "sha256": "db8090c34f52395f43f3ab1cb3bd96537a6dd45ba0d51a2f3a0ef462ab33a3cf",
-  "size": 13918473,
-  "date": "2026-11-30",
-  "notes": "Settings → Phone lists the AniBox apps open on your Wi-Fi (the Shield, your phones). Use its library takes the Shield's sync folder without typing a path, and the phone app can find this PC or type its 6-digit code. Turn off Show this PC to my other devices to stay hidden.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.59.0/AniBox-1.59.0-windows.zip"
+  "version": "1.60.0",
+  "file": "AniBox-1.60.0-windows.zip",
+  "sha256": "8b4b452ffdc83e69efd885f614d3dd880414cf30384f82ea2c31984e03c00d3c",
+  "size": 13924537,
+  "date": "2026-12-01",
+  "notes": "Fixes from the final review (33).\nA profile without an emoji or photo shows a person symbol.\nUse its library asks first and keeps the Shield's own shows in the sync folder.\nKids profiles: their phone decisions don't change the PC; no movie-night link or Wi-Fi device list.\nMovie night: a guest's pick plays next on CastApp TV; limits per phone.\nNew setting: Original titles in Japanese script (off).\nUpdates install only when the release names a checksum.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.60.0/AniBox-1.60.0-windows.zip"
 }
