@@ -1,9 +1,9 @@
 {
-  "version": "1.60.0",
-  "file": "AniBox-1.60.0-windows.zip",
-  "sha256": "8b4b452ffdc83e69efd885f614d3dd880414cf30384f82ea2c31984e03c00d3c",
-  "size": 13924537,
+  "version": "1.61.0",
+  "file": "AniBox-1.61.0-windows.zip",
+  "sha256": "30bd5c33e15f34dd6d7bb92c113e8417c80c4c1dfb877b2c65b6ee29982a6e2e",
+  "size": 13926582,
   "date": "2026-12-01",
-  "notes": "Fixes from the final review (33).\nA profile without an emoji or photo shows a person symbol.\nUse its library asks first and keeps the Shield's own shows in the sync folder.\nKids profiles: their phone decisions don't change the PC; no movie-night link or Wi-Fi device list.\nMovie night: a guest's pick plays next on CastApp TV; limits per phone.\nNew setting: Original titles in Japanese script (off).\nUpdates install only when the release names a checksum.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.60.0/AniBox-1.60.0-windows.zip"
+  "notes": "Reset for info files and posters: a Reset tick in Settings → Info files (and for picked shows in the Library bar) writes AniBox's own .nfo files and posters fresh.\nThe old files go to AniBox's bin first; Undo the last writing puts them back.\nYour own and edited files stay; locked shows get nothing.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.61.0/AniBox-1.61.0-windows.zip"
 }
