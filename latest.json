@@ -1,9 +1,9 @@
 {
-  "version": "1.62.0",
-  "file": "AniBox-1.62.0-windows.zip",
-  "sha256": "9c8a7cefeb2639a816ebd714cd04b7b67ec13918ae5a09f10641eb36d1d63784",
-  "size": 13927133,
+  "version": "1.63.0",
+  "file": "AniBox-1.63.0-windows.zip",
+  "sha256": "6591d6572e15d9f79fe835a02c89186187e3593a34ea3cfc75d8814bee6d3397",
+  "size": 13974806,
   "date": "2026-12-01",
-  "notes": "Empty the bin: Settings → Your data → Tidy up now lists AniBox's bin after a reset of info files and posters, with a one-click Empty the bin. It warns first, because Undo can't bring the old posters back after that.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.62.0/AniBox-1.62.0-windows.zip"
+  "notes": "Filler and recap episodes marked, with skipping; skip recaps and previews. Time left per show, spoiler-free mode, subtitle timing per show and a Labs switch. Damaged-file check, Why won't it play?, and a test report from all devices. Linking a device asks for the code on its screen; NFO Undo takes back one writing at a time. Settings that never saved (theme, simple mode, TV options) now save.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.0/AniBox-1.63.0-windows.zip"
 }
