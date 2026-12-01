@@ -1,9 +1,9 @@
 {
-  "version": "1.63.1",
-  "file": "AniBox-1.63.1-windows.zip",
-  "sha256": "b971c32d54b102b8e5a76bc76d74dfb245a1b66b5be9937df695ec7de3c3d9b0",
-  "size": 13981527,
+  "version": "1.63.2",
+  "file": "AniBox-1.63.2-windows.zip",
+  "sha256": "c45c4f725f0d3d95d4e8f5ea97c1442f62581b38c0df2a392da8a6b1511be4e1",
+  "size": 13981994,
   "date": "2026-12-01",
-  "notes": "Fixes from the final review: the 6-digit linking code now exists only while Link a phone or PC is open (10 minutes, a new code each time) and the device's proof covers its address and time, so a copied announcement fails. TV copies stay visible with Labs off. Missing German texts added. Spoiler-free mode hides file names too. A switch to turn the online filler lookup off. Damaged-files check: ffprobe only when asked, saved safely, CSV quoting. Safer test reports from devices. Phone/TV: the show page updates when you change filler/recap skipping, previews are only skipped at the real end, the 24 Hz switch prefers an exact match.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.1/AniBox-1.63.1-windows.zip"
+  "notes": "Two more fixes from the last check: when two devices on the Wi-Fi claim to be the same one and both fit the linking code, AniBox links to neither. Damaged files: checking a show again without ffprobe keeps the 'no length' problems an earlier check found.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.2/AniBox-1.63.2-windows.zip"
 }
