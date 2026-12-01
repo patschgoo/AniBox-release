@@ -1,9 +1,9 @@
 {
-  "version": "1.61.0",
-  "file": "AniBox-1.61.0-windows.zip",
-  "sha256": "30bd5c33e15f34dd6d7bb92c113e8417c80c4c1dfb877b2c65b6ee29982a6e2e",
-  "size": 13926582,
+  "version": "1.62.0",
+  "file": "AniBox-1.62.0-windows.zip",
+  "sha256": "9c8a7cefeb2639a816ebd714cd04b7b67ec13918ae5a09f10641eb36d1d63784",
+  "size": 13927133,
   "date": "2026-12-01",
-  "notes": "Reset for info files and posters: a Reset tick in Settings → Info files (and for picked shows in the Library bar) writes AniBox's own .nfo files and posters fresh.\nThe old files go to AniBox's bin first; Undo the last writing puts them back.\nYour own and edited files stay; locked shows get nothing.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.61.0/AniBox-1.61.0-windows.zip"
+  "notes": "Empty the bin: Settings → Your data → Tidy up now lists AniBox's bin after a reset of info files and posters, with a one-click Empty the bin. It warns first, because Undo can't bring the old posters back after that.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.62.0/AniBox-1.62.0-windows.zip"
 }
