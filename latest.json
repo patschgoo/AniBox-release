@@ -1,9 +1,9 @@
 {
-  "version": "1.63.0",
-  "file": "AniBox-1.63.0-windows.zip",
-  "sha256": "6591d6572e15d9f79fe835a02c89186187e3593a34ea3cfc75d8814bee6d3397",
-  "size": 13974806,
+  "version": "1.63.1",
+  "file": "AniBox-1.63.1-windows.zip",
+  "sha256": "b971c32d54b102b8e5a76bc76d74dfb245a1b66b5be9937df695ec7de3c3d9b0",
+  "size": 13981527,
   "date": "2026-12-01",
-  "notes": "Filler and recap episodes marked, with skipping; skip recaps and previews. Time left per show, spoiler-free mode, subtitle timing per show and a Labs switch. Damaged-file check, Why won't it play?, and a test report from all devices. Linking a device asks for the code on its screen; NFO Undo takes back one writing at a time. Settings that never saved (theme, simple mode, TV options) now save.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.0/AniBox-1.63.0-windows.zip"
+  "notes": "Fixes from the final review: the 6-digit linking code now exists only while Link a phone or PC is open (10 minutes, a new code each time) and the device's proof covers its address and time, so a copied announcement fails. TV copies stay visible with Labs off. Missing German texts added. Spoiler-free mode hides file names too. A switch to turn the online filler lookup off. Damaged-files check: ffprobe only when asked, saved safely, CSV quoting. Safer test reports from devices. Phone/TV: the show page updates when you change filler/recap skipping, previews are only skipped at the real end, the 24 Hz switch prefers an exact match.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.1/AniBox-1.63.1-windows.zip"
 }
