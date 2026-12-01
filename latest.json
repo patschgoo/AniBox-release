@@ -1,9 +1,9 @@
 {
-  "version": "1.63.3",
-  "file": "AniBox-1.63.3-windows.zip",
-  "sha256": "e9796a4c5ac9585de408ed32923ddee64b315212eb020630f5823a752eac5349",
-  "size": 13984629,
+  "version": "1.64.0",
+  "file": "AniBox-1.64.0-windows.zip",
+  "sha256": "5994dc82b2b5bc72754353ae9151b5e51ba4473cb05d0c64c2bfb7876615cc18",
+  "size": 13999360,
   "date": "2026-12-01",
-  "notes": "Linking a phone or the Shield: the 6-digit code is now checked by the device that shows it, while you type it. Nothing on the Wi-Fi can work it out any more, and after 5 wrong tries a new code shows. Update the phone and the Shield to AniBox for Android 0.35.2 as well: older versions can't link with this one.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.3/AniBox-1.63.3-windows.zip"
+  "notes": "Every device a host: a backup copy of the Sync folder on this PC (used when the Shield is off). Episodes name the device that holds them and grey out while it's off, with a Plays now filter. Share my files (Settings → Phone, off until you turn it on): your phones and TV play the episodes on this PC's own disks while AniBox is open.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.64.0/AniBox-1.64.0-windows.zip"
 }
