@@ -1,9 +1,9 @@
 {
-  "version": "1.63.2",
-  "file": "AniBox-1.63.2-windows.zip",
-  "sha256": "c45c4f725f0d3d95d4e8f5ea97c1442f62581b38c0df2a392da8a6b1511be4e1",
-  "size": 13981994,
+  "version": "1.63.3",
+  "file": "AniBox-1.63.3-windows.zip",
+  "sha256": "e9796a4c5ac9585de408ed32923ddee64b315212eb020630f5823a752eac5349",
+  "size": 13984629,
   "date": "2026-12-01",
-  "notes": "Two more fixes from the last check: when two devices on the Wi-Fi claim to be the same one and both fit the linking code, AniBox links to neither. Damaged files: checking a show again without ffprobe keeps the 'no length' problems an earlier check found.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.2/AniBox-1.63.2-windows.zip"
+  "notes": "Linking a phone or the Shield: the 6-digit code is now checked by the device that shows it, while you type it. Nothing on the Wi-Fi can work it out any more, and after 5 wrong tries a new code shows. Update the phone and the Shield to AniBox for Android 0.35.2 as well: older versions can't link with this one.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.63.3/AniBox-1.63.3-windows.zip"
 }
