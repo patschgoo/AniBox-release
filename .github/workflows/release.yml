@@ -5,7 +5,8 @@
 # This workflow then:
 #   1. creates the release v<version> with the zip, its .sha256 file and the notes from latest.json,
 #   2. puts latest.json (pointing at the release's download) and the README on main,
-#   3. deletes the upload branch, so the zip doesn't stay in main's history.
+#   3. deletes the upload branch, so the zip doesn't stay in main's history (and any upload branch an
+#      earlier run left behind: GitHub keeps only one waiting run per group, so a dropped one is caught here).
 # On main it also makes releases for every zip found in main's history (1.9.0 on) and removes zips
 # still lying in main's folder.
 name: Release
