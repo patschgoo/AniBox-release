@@ -1,9 +1,9 @@
 {
-  "version": "1.72.0",
-  "file": "AniBox-1.72.0-windows.zip",
-  "sha256": "af12403027db5b0e810b3a983a89c32b48dd1a0018056e699770187f490bffbf",
-  "size": 14080739,
+  "version": "1.73.0",
+  "file": "AniBox-1.73.0-windows.zip",
+  "sha256": "2afc9b82547ae923452fa8b57fc484248b426df9e7d1d649c473e6afa3406a8b",
+  "size": 14084233,
   "date": "2026-12-02",
-  "notes": "Link by code works without a library on either device. Link and Link + use its library in Settings → Phone. Linked devices show Linked.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.72.0/AniBox-1.72.0-windows.zip"
+  "notes": "Closing the AniBox window now ends AniBox within seconds, so no pythonw.exe is left running. It only stays while mpv or the TV is playing, or until a file move, scan or Plex backup is done. Downloads, Keep and TV copies stop and go on next time.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.73.0/AniBox-1.73.0-windows.zip"
 }
