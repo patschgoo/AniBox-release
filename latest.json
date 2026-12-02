@@ -1,9 +1,9 @@
 {
-  "version": "1.64.0",
-  "file": "AniBox-1.64.0-windows.zip",
-  "sha256": "5994dc82b2b5bc72754353ae9151b5e51ba4473cb05d0c64c2bfb7876615cc18",
-  "size": 13999360,
-  "date": "2026-12-01",
-  "notes": "Every device a host: a backup copy of the Sync folder on this PC (used when the Shield is off). Episodes name the device that holds them and grey out while it's off, with a Plays now filter. Share my files (Settings → Phone, off until you turn it on): your phones and TV play the episodes on this PC's own disks while AniBox is open.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.64.0/AniBox-1.64.0-windows.zip"
+  "version": "1.65.0",
+  "file": "AniBox-1.65.0-windows.zip",
+  "sha256": "66add480f334addde2b25e65e906bf342017e926cbdff4e895eb8838fdbf193e",
+  "size": 14003377,
+  "date": "2026-12-02",
+  "notes": "Copy Plex's details also keeps every episode's picture; show pages use them first.\nInfo files: poster.jpg is now the poster Plex showed (else MyAnimeList's), and a new tick saves episode pictures as 'video name.jpg' next to the videos (Plex's first, else Kitsu's). Only where none is there yet; Reset and Undo work for them too.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.65.0/AniBox-1.65.0-windows.zip"
 }
