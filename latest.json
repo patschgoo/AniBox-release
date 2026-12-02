@@ -1,9 +1,9 @@
 {
-  "version": "1.66.0",
-  "file": "AniBox-1.66.0-windows.zip",
-  "sha256": "7a64bb13845259410740633c26d11fc67c4ea2d3600fa79717fbfdbd9974df0c",
-  "size": 14013572,
+  "version": "1.67.0",
+  "file": "AniBox-1.67.0-windows.zip",
+  "sha256": "ba436ae15d9ea1a41cbc49975e55e051784dcdb0652c116e23c8bed88b941667",
+  "size": 14022922,
   "date": "2026-12-02",
-  "notes": "Extras: a show's openings and endings without credits, trailers and PVs, and bonus videos are found by folder (NCOP, NCED, NC, Trailers, PV, Featurettes, Bonus, Extras …) and by name (NCOP1, PV2, -trailer …). They never count as episodes. A show's page has an Extras fold that plays them without marking anything; cards say \"12 episodes + 3 extras\". Extras in Plex (Settings) lists extras Plex would take for episodes, old → new; AniBox moves nothing. Find opening and ending also uses the creditless opening/ending where comparing episodes found nothing. Your clips can use your shows' openings and endings as bumpers.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.66.0/AniBox-1.66.0-windows.zip"
+  "notes": "Extras online: a show's Extras also lists its official trailer (AniList) and, with your own free YouTube key (Settings → Extras online), its PVs and creditless openings and endings from official channels. They play in YouTube's own player inside AniBox; nothing is downloaded. Show missing extras (off by default) marks what isn't in your folders and lists those shows. Where to watch always shows YouTube: free on official channels, and to rent or buy where YouTube offers it.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.67.0/AniBox-1.67.0-windows.zip"
 }
