@@ -1,9 +1,9 @@
 {
-  "version": "1.70.0",
-  "file": "AniBox-1.70.0-windows.zip",
-  "sha256": "6af2882643717aebf3da4d8e87a8f1f54c3ed7f5ad96d056de1cf5bee395c2a8",
-  "size": 14071539,
+  "version": "1.71.0",
+  "file": "AniBox-1.71.0-windows.zip",
+  "sha256": "9deb87d893712433283ffeb5afb451e519b3c805d56cdf87fda80b64cb88c896",
+  "size": 14079462,
   "date": "2026-12-02",
-  "notes": "Fixes the four points left open by the full review: Use Plex's matches now needs your Confirm match before locked shows get info from it; AniBox Link: devices that were off during Remove get the new key when they're back (within 30 days), and the link works over IPv6 too (no relinking needed after 1.69.0); help news updated.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.70.0/AniBox-1.70.0-windows.zip"
+  "notes": "AniBox Link gets an optional key keeper: turn on 'This device keeps the keys' on one device that's usually on (like the Shield), and only it can hand out a new link key, so a lost phone can't fake one. With the switch off everywhere, the link works as in 1.70.0. No relinking needed.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.71.0/AniBox-1.71.0-windows.zip"
 }
