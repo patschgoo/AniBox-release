@@ -1,9 +1,9 @@
 {
-  "version": "1.71.0",
-  "file": "AniBox-1.71.0-windows.zip",
-  "sha256": "9deb87d893712433283ffeb5afb451e519b3c805d56cdf87fda80b64cb88c896",
-  "size": 14079462,
+  "version": "1.72.0",
+  "file": "AniBox-1.72.0-windows.zip",
+  "sha256": "af12403027db5b0e810b3a983a89c32b48dd1a0018056e699770187f490bffbf",
+  "size": 14080739,
   "date": "2026-12-02",
-  "notes": "AniBox Link gets an optional key keeper: turn on 'This device keeps the keys' on one device that's usually on (like the Shield), and only it can hand out a new link key, so a lost phone can't fake one. With the switch off everywhere, the link works as in 1.70.0. No relinking needed.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.71.0/AniBox-1.71.0-windows.zip"
+  "notes": "Link by code works without a library on either device. Link and Link + use its library in Settings → Phone. Linked devices show Linked.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.72.0/AniBox-1.72.0-windows.zip"
 }
