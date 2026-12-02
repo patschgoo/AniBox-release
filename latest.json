@@ -1,9 +1,9 @@
 {
-  "version": "1.67.0",
-  "file": "AniBox-1.67.0-windows.zip",
-  "sha256": "ba436ae15d9ea1a41cbc49975e55e051784dcdb0652c116e23c8bed88b941667",
-  "size": 14022922,
+  "version": "1.68.0",
+  "file": "AniBox-1.68.0-windows.zip",
+  "sha256": "728095dc6c40ad0156e109f06e0f0c5f591c7d734a63c1ed0306a1bd81a05253",
+  "size": 14055060,
   "date": "2026-12-02",
-  "notes": "Extras online: a show's Extras also lists its official trailer (AniList) and, with your own free YouTube key (Settings → Extras online), its PVs and creditless openings and endings from official channels. They play in YouTube's own player inside AniBox; nothing is downloaded. Show missing extras (off by default) marks what isn't in your folders and lists those shows. Where to watch always shows YouTube: free on official channels, and to rent or buy where YouTube offers it.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.67.0/AniBox-1.67.0-windows.zip"
+  "notes": "AniBox Link: your PC, phones and the Shield reach each other from any network, built in and free (no VPN app, no account). Link once by QR code or 6-digit code; devices that were never linked get no answer. Settings → Phone lists your linked devices; Remove shuts out a lost phone. Devices linked before this version need linking once more. Update the phone and Shield to AniBox for Android 0.40.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.68.0/AniBox-1.68.0-windows.zip"
 }
