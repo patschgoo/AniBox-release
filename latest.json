@@ -1,9 +1,9 @@
 {
-  "version": "1.65.0",
-  "file": "AniBox-1.65.0-windows.zip",
-  "sha256": "66add480f334addde2b25e65e906bf342017e926cbdff4e895eb8838fdbf193e",
-  "size": 14003377,
+  "version": "1.66.0",
+  "file": "AniBox-1.66.0-windows.zip",
+  "sha256": "7a64bb13845259410740633c26d11fc67c4ea2d3600fa79717fbfdbd9974df0c",
+  "size": 14013572,
   "date": "2026-12-02",
-  "notes": "Copy Plex's details also keeps every episode's picture; show pages use them first.\nInfo files: poster.jpg is now the poster Plex showed (else MyAnimeList's), and a new tick saves episode pictures as 'video name.jpg' next to the videos (Plex's first, else Kitsu's). Only where none is there yet; Reset and Undo work for them too.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.65.0/AniBox-1.65.0-windows.zip"
+  "notes": "Extras: a show's openings and endings without credits, trailers and PVs, and bonus videos are found by folder (NCOP, NCED, NC, Trailers, PV, Featurettes, Bonus, Extras …) and by name (NCOP1, PV2, -trailer …). They never count as episodes. A show's page has an Extras fold that plays them without marking anything; cards say \"12 episodes + 3 extras\". Extras in Plex (Settings) lists extras Plex would take for episodes, old → new; AniBox moves nothing. Find opening and ending also uses the creditless opening/ending where comparing episodes found nothing. Your clips can use your shows' openings and endings as bumpers.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.66.0/AniBox-1.66.0-windows.zip"
 }
