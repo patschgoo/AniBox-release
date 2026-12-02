@@ -1,9 +1,9 @@
 {
-  "version": "1.68.0",
-  "file": "AniBox-1.68.0-windows.zip",
-  "sha256": "728095dc6c40ad0156e109f06e0f0c5f591c7d734a63c1ed0306a1bd81a05253",
-  "size": 14055060,
+  "version": "1.69.0",
+  "file": "AniBox-1.69.0-windows.zip",
+  "sha256": "bbc5b3f5b0765c6ff9b09231e06c7d2c9d42ef00881fda8b264c5bba34fe3691",
+  "size": 14064571,
   "date": "2026-12-02",
-  "notes": "AniBox Link: your PC, phones and the Shield reach each other from any network, built in and free (no VPN app, no account). Link once by QR code or 6-digit code; devices that were never linked get no answer. Settings → Phone lists your linked devices; Remove shuts out a lost phone. Devices linked before this version need linking once more. Update the phone and Shield to AniBox for Android 0.40.0.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.68.0/AniBox-1.68.0-windows.zip"
+  "notes": "Fixes from a full review: AniBox Link safer and steadier (update the PC, phones and the Shield together, then link once more); the phone sync no longer replays old decisions when the Shield sleeps; restoring a backup keeps your update source and safety settings; Start again from here counts as un-marked by hand; extras numbers, Plex names and official channels fixed; help pages for Extras and AniBox Link.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.69.0/AniBox-1.69.0-windows.zip"
 }
