@@ -1,9 +1,9 @@
 {
-  "version": "1.69.0",
-  "file": "AniBox-1.69.0-windows.zip",
-  "sha256": "bbc5b3f5b0765c6ff9b09231e06c7d2c9d42ef00881fda8b264c5bba34fe3691",
-  "size": 14064571,
+  "version": "1.70.0",
+  "file": "AniBox-1.70.0-windows.zip",
+  "sha256": "6af2882643717aebf3da4d8e87a8f1f54c3ed7f5ad96d056de1cf5bee395c2a8",
+  "size": 14071539,
   "date": "2026-12-02",
-  "notes": "Fixes from a full review: AniBox Link safer and steadier (update the PC, phones and the Shield together, then link once more); the phone sync no longer replays old decisions when the Shield sleeps; restoring a backup keeps your update source and safety settings; Start again from here counts as un-marked by hand; extras numbers, Plex names and official channels fixed; help pages for Extras and AniBox Link.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.69.0/AniBox-1.69.0-windows.zip"
+  "notes": "Fixes the four points left open by the full review: Use Plex's matches now needs your Confirm match before locked shows get info from it; AniBox Link: devices that were off during Remove get the new key when they're back (within 30 days), and the link works over IPv6 too (no relinking needed after 1.69.0); help news updated.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.70.0/AniBox-1.70.0-windows.zip"
 }
