@@ -1,9 +1,9 @@
 {
-  "version": "1.78.0",
-  "file": "AniBox-1.78.0-windows.zip",
-  "sha256": "669b9e335b93420d3de4e71675a0cd68a3d140e6edb5224f53972af7187c1ee6",
-  "size": 14124817,
+  "version": "1.79.0",
+  "file": "AniBox-1.79.0-windows.zip",
+  "sha256": "1e6980178b02faaeba573097af9e5545d51399aba045f0109d5eb27fe92641ca",
+  "size": 14130484,
   "date": "2026-12-03",
-  "notes": "Fixes from the review of linking. Update all your devices together: one-tap linking now needs 1.78 / Android 0.48 on both sides.\n- One-tap linking shows 6 digits to compare, and neither side can pick them.\n- Two devices that both already have links don't merge groups any more; use Leave the link on one first.\n- Always accept works only on your home network (known by its router) and only for devices on it. Everywhere is now a button: Accept everywhere for 10 min.\n- After 5 wrong codes, no new code shows for 10 minutes.\n- Link from anywhere: steadier, Stop while looking, and Link off ends it.\n- Stop button while asking another device; Decline is selected first.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.78.0/AniBox-1.78.0-windows.zip"
+  "notes": "Max linked devices: Settings → Phone → AniBox Link → Max linked devices sets the most devices your link may have (no limit at first). When it's full, new devices can't link; devices already linked always stay. The key keeper sets it; without one the PC that joined first, then the Shield, then the phone the others joined. Update all your devices: older ones ignore the limit.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.79.0/AniBox-1.79.0-windows.zip"
 }
