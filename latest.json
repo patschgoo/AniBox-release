@@ -1,9 +1,9 @@
 {
-  "version": "1.74.0",
-  "file": "AniBox-1.74.0-windows.zip",
-  "sha256": "1cfff559cf0b16935c3a7f67aabb33c9a88fba97ae68c11ca78f5adfe1938dbe",
-  "size": 14092718,
-  "date": "2026-12-02",
-  "notes": "Settings → Your data → Reset to clean install: starts AniBox fresh, as if just installed, after a warning you accept. Your videos stay; the old data waits in a safety copy you can bring back.\nRemoving a folder in Settings and restoring a backup file now ask first.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.74.0/AniBox-1.74.0-windows.zip"
+  "version": "1.75.0",
+  "file": "AniBox-1.75.0-windows.zip",
+  "sha256": "93c97bbd33320152f7fbb3478b46f99c76bfc372e4ce796c7f528bde67081a50",
+  "size": 14107771,
+  "date": "2026-12-03",
+  "notes": "Link with one tap: devices on the same network ask each other \"Link with …?\" with 4 digits to compare, and you press Accept on the other screen.\nNew setting: when another device asks to link, Ask me or Always accept, and Always accept only at home or everywhere.\nRename this PC for your other devices (Settings → Phone).",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.75.0/AniBox-1.75.0-windows.zip"
 }
