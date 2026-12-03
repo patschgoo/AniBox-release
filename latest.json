@@ -1,9 +1,9 @@
 {
-  "version": "1.77.0",
-  "file": "AniBox-1.77.0-windows.zip",
-  "sha256": "327a33825b17e489b0e906f1c6172854ab80722133191335e4b83b167589a3a5",
-  "size": 14116894,
+  "version": "1.78.0",
+  "file": "AniBox-1.78.0-windows.zip",
+  "sha256": "669b9e335b93420d3de4e71675a0cd68a3d140e6edb5224f53972af7187c1ee6",
+  "size": 14124817,
   "date": "2026-12-03",
-  "notes": "Update now no longer leaves the old window behind: the same window loads the new version by itself (from the next update on; this one still leaves the old window once). A finished Download no longer makes Settings jump to another group.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.77.0/AniBox-1.77.0-windows.zip"
+  "notes": "Fixes from the review of linking. Update all your devices together: one-tap linking now needs 1.78 / Android 0.48 on both sides.\n- One-tap linking shows 6 digits to compare, and neither side can pick them.\n- Two devices that both already have links don't merge groups any more; use Leave the link on one first.\n- Always accept works only on your home network (known by its router) and only for devices on it. Everywhere is now a button: Accept everywhere for 10 min.\n- After 5 wrong codes, no new code shows for 10 minutes.\n- Link from anywhere: steadier, Stop while looking, and Link off ends it.\n- Stop button while asking another device; Decline is selected first.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.78.0/AniBox-1.78.0-windows.zip"
 }
