@@ -1,9 +1,9 @@
 {
-  "version": "1.79.0",
-  "file": "AniBox-1.79.0-windows.zip",
-  "sha256": "1e6980178b02faaeba573097af9e5545d51399aba045f0109d5eb27fe92641ca",
-  "size": 14130484,
+  "version": "1.80.0",
+  "file": "AniBox-1.80.0-windows.zip",
+  "sha256": "2637bd912fba9f7b6aa0fb858d3832916ad170e0bc85edaf11858d98c0efd1d1",
+  "size": 14134244,
   "date": "2026-12-03",
-  "notes": "Max linked devices: Settings → Phone → AniBox Link → Max linked devices sets the most devices your link may have (no limit at first). When it's full, new devices can't link; devices already linked always stay. The key keeper sets it; without one the PC that joined first, then the Shield, then the phone the others joined. Update all your devices: older ones ignore the limit.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.79.0/AniBox-1.79.0-windows.zip"
+  "notes": "Key keeper only with a yes: This device keeps the keys now asks first. With a key keeper, it has to accept the hand-over; with none yet, the PC that joined first (then the Shield, then the phone the others joined) has to accept. Both screens show the same 6 digits. A device that names itself key keeper without that yes is refused. Update all your devices: older ones still hand the keys over without asking.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.80.0/AniBox-1.80.0-windows.zip"
 }
