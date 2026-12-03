@@ -1,9 +1,9 @@
 {
-  "version": "1.76.0",
-  "file": "AniBox-1.76.0-windows.zip",
-  "sha256": "7411ffcc9f33b1374cf4c0772eb810ebe7141bcc7e6d6cf38b2a1fb3017d5d9f",
-  "size": 14115054,
+  "version": "1.77.0",
+  "file": "AniBox-1.77.0-windows.zip",
+  "sha256": "327a33825b17e489b0e906f1c6172854ab80722133191335e4b83b167589a3a5",
+  "size": 14116894,
   "date": "2026-12-03",
-  "notes": "Link from anywhere: Settings → Phone → AniBox Link → Link from anywhere shows a 12-character code for 10 minutes. Type it on the other device, on any network. It's off until you press it, and works once.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.76.0/AniBox-1.76.0-windows.zip"
+  "notes": "Update now no longer leaves the old window behind: the same window loads the new version by itself (from the next update on; this one still leaves the old window once). A finished Download no longer makes Settings jump to another group.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.77.0/AniBox-1.77.0-windows.zip"
 }
