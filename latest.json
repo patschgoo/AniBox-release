@@ -1,9 +1,9 @@
 {
-  "version": "1.80.0",
-  "file": "AniBox-1.80.0-windows.zip",
-  "sha256": "2637bd912fba9f7b6aa0fb858d3832916ad170e0bc85edaf11858d98c0efd1d1",
-  "size": 14134244,
+  "version": "1.80.1",
+  "file": "AniBox-1.80.1-windows.zip",
+  "sha256": "00656b6619267cc8d5dced05f424b55a7573f3daaca8f8386cce96936e07ed0f",
+  "size": 14134561,
   "date": "2026-12-03",
-  "notes": "Key keeper only with a yes: This device keeps the keys now asks first. With a key keeper, it has to accept the hand-over; with none yet, the PC that joined first (then the Shield, then the phone the others joined) has to accept. Both screens show the same 6 digits. A device that names itself key keeper without that yes is refused. Update all your devices: older ones still hand the keys over without asking.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.80.0/AniBox-1.80.0-windows.zip"
+  "notes": "One-tap linking on Windows: when this PC is already answering one device, a second one that taps Link now hears busy instead of can't reach.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.80.1/AniBox-1.80.1-windows.zip"
 }
