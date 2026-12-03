@@ -1,9 +1,9 @@
 {
-  "version": "1.75.0",
-  "file": "AniBox-1.75.0-windows.zip",
-  "sha256": "93c97bbd33320152f7fbb3478b46f99c76bfc372e4ce796c7f528bde67081a50",
-  "size": 14107771,
+  "version": "1.76.0",
+  "file": "AniBox-1.76.0-windows.zip",
+  "sha256": "7411ffcc9f33b1374cf4c0772eb810ebe7141bcc7e6d6cf38b2a1fb3017d5d9f",
+  "size": 14115054,
   "date": "2026-12-03",
-  "notes": "Link with one tap: devices on the same network ask each other \"Link with …?\" with 4 digits to compare, and you press Accept on the other screen.\nNew setting: when another device asks to link, Ask me or Always accept, and Always accept only at home or everywhere.\nRename this PC for your other devices (Settings → Phone).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.75.0/AniBox-1.75.0-windows.zip"
+  "notes": "Link from anywhere: Settings → Phone → AniBox Link → Link from anywhere shows a 12-character code for 10 minutes. Type it on the other device, on any network. It's off until you press it, and works once.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.76.0/AniBox-1.76.0-windows.zip"
 }
