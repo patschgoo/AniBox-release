@@ -1,9 +1,9 @@
 {
-  "version": "1.81.0",
-  "file": "AniBox-1.81.0-windows.zip",
-  "sha256": "feb1ccbaf238da90cf2cc846f933ab47778bee2d7607eb4a0c0d73635634c484",
-  "size": 14150573,
-  "date": "2026-12-03",
-  "notes": "Settings in 8 tabs, the same on the PC, phone and TV: Library, Locks, Watching, Devices and link, TV, Show info, Accounts and Plex, AniBox. A status strip on top, a Tools and fixes page, one Skipping block, one switch for newer and advanced settings, info files per library, language chips with names, and AniBox Link now shows even without a Sync folder.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.81.0/AniBox-1.81.0-windows.zip"
+  "version": "1.82.0",
+  "file": "AniBox-1.82.0-windows.zip",
+  "sha256": "857d3fccb5be334e092ea363638cd52e35750b035d9f619dd1ba8e136e8fb03a",
+  "size": 14168483,
+  "date": "2026-12-04",
+  "notes": "Linked devices show their libraries and where their Sync folder is. Two devices that each have their own link can be put together into one link, and a device that was set up again can take its old place (Old <name>? Remove it). Every device now has its own Sync folder, made by itself (on this PC in AniBox's folder); linked devices swap library and progress over AniBox Link, and Change … moves the folder. Saving libraries no longer starts a scan: press Scan now when you want. Update all your devices: phones and the Shield need AniBox for Android 0.52.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.82.0/AniBox-1.82.0-windows.zip"
 }
