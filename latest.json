@@ -1,9 +1,9 @@
 {
-  "version": "1.82.0",
-  "file": "AniBox-1.82.0-windows.zip",
-  "sha256": "857d3fccb5be334e092ea363638cd52e35750b035d9f619dd1ba8e136e8fb03a",
-  "size": 14168483,
+  "version": "1.83.0",
+  "file": "AniBox-1.83.0-windows.zip",
+  "sha256": "ab7f78c972c5dd58a4f2c1dc668ee07ead3c437b61b8b11b6805e80d8b31136d",
+  "size": 14186177,
   "date": "2026-12-04",
-  "notes": "Linked devices show their libraries and where their Sync folder is. Two devices that each have their own link can be put together into one link, and a device that was set up again can take its old place (Old <name>? Remove it). Every device now has its own Sync folder, made by itself (on this PC in AniBox's folder); linked devices swap library and progress over AniBox Link, and Change … moves the folder. Saving libraries no longer starts a scan: press Scan now when you want. Update all your devices: phones and the Shield need AniBox for Android 0.52.0.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.82.0/AniBox-1.82.0-windows.zip"
+  "notes": "Clean uninstall and reinstall. New: Settings → AniBox → Your data → Uninstall AniBox… removes all of AniBox's data and the program itself; folders on other drives and this PC's files in a shared Sync folder only with a tick, listed first. Leave the link, Reset and Uninstall tell your linked devices to forget this PC, so no ghost devices stay. A fresh PC no longer replays old match and lock decisions from other devices. A reinstalled device no longer counts toward Max linked devices twice; Always accept only works once this PC is linked; the library of the device that already has one keeps its id. Update your phone and Shield to AniBox for Android 0.53.0 too.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.83.0/AniBox-1.83.0-windows.zip"
 }
