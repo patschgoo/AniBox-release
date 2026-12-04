@@ -1,9 +1,9 @@
 {
-  "version": "1.84.0",
-  "file": "AniBox-1.84.0-windows.zip",
-  "sha256": "4e937c7ea5884763a148582cfc3126deaeb7efedd61ed13a8f3c6f69498894c9",
-  "size": 14208531,
+  "version": "1.85.0",
+  "file": "AniBox-1.85.0-windows.zip",
+  "sha256": "f0fff6a7ff8ddd36c7a7d80cf6645c48e6919991b84ece7138e0e41ded480820",
+  "size": 14223739,
   "date": "2026-12-04",
-  "notes": "Uninstall follow-ups: Reset and Uninstall can remove an older Sync folder on a share (listed files, your tick); Move into this device's storage; linked devices not seen for 30 days are pointed out; Stop using a key keeper that is gone; a new copy that finds old AniBox data asks Keep it or Start fresh; to-do buttons for Plex, MyAnimeList, AniList and one-prompt firewall rule removal.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.84.0/AniBox-1.84.0-windows.zip"
+  "notes": "Link devices on your Plex account: sign into Plex once on each device (Settings → Devices and link → Link automatically) and AniBoxes on the same Plex account link by themselves on the same Wi-Fi, with a notice. Main account only; each device proves its own key is listed under Plex → Authorized Devices as \"AniBox Link\". A device taken off that list shows \"Remove it?\" (nothing removed by itself). New: \"My Tailscale network counts as home\" for Always accept (devices shared in from another Tailscale network are refused). Update every device; not tried on real devices yet.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.85.0/AniBox-1.85.0-windows.zip"
 }
