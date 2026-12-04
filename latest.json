@@ -1,9 +1,9 @@
 {
-  "version": "1.86.0",
-  "file": "AniBox-1.86.0-windows.zip",
-  "sha256": "b1f85682089a15a058632c57b0afe387b72d7dad7bd1771e11d41dd3845ebcc4",
-  "size": 14233697,
+  "version": "1.88.0",
+  "file": "AniBox-1.88.0-windows.zip",
+  "sha256": "45ab6079ea2f179b587b9ca6c5fd231890bd82252ca1b2d65fd571647695413f",
+  "size": 14245581,
   "date": "2026-12-04",
-  "notes": "Find your AniBoxes through Tailscale: your other AniBoxes on your own Tailscale network show up under Your devices, at home or away, and link with one tap. The PC asks its own Tailscale program; an optional read-only Tailscale key works without it. Typing or scanning a code moved under Other ways to link.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.86.0/AniBox-1.86.0-windows.zip"
+  "notes": "Home video and Documentary library types: pick them per library in Settings → Library → Libraries to show (never guessed). Home videos are never looked up online, sort by date (newest first) and get info files for Plex with the date and the event; documentaries are looked up on TMDB like series and movies. Each gets a Library tab and a Home row. Also new: scans and long jobs show a percent, the step and the time left. Update the phone and Shield app to 0.58.0 too. Not tried on real folders yet.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.88.0/AniBox-1.88.0-windows.zip"
 }
