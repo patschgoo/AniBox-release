@@ -1,9 +1,9 @@
 {
-  "version": "1.85.0",
-  "file": "AniBox-1.85.0-windows.zip",
-  "sha256": "f0fff6a7ff8ddd36c7a7d80cf6645c48e6919991b84ece7138e0e41ded480820",
-  "size": 14223739,
+  "version": "1.86.0",
+  "file": "AniBox-1.86.0-windows.zip",
+  "sha256": "b1f85682089a15a058632c57b0afe387b72d7dad7bd1771e11d41dd3845ebcc4",
+  "size": 14233697,
   "date": "2026-12-04",
-  "notes": "Link devices on your Plex account: sign into Plex once on each device (Settings → Devices and link → Link automatically) and AniBoxes on the same Plex account link by themselves on the same Wi-Fi, with a notice. Main account only; each device proves its own key is listed under Plex → Authorized Devices as \"AniBox Link\". A device taken off that list shows \"Remove it?\" (nothing removed by itself). New: \"My Tailscale network counts as home\" for Always accept (devices shared in from another Tailscale network are refused). Update every device; not tried on real devices yet.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.85.0/AniBox-1.85.0-windows.zip"
+  "notes": "Find your AniBoxes through Tailscale: your other AniBoxes on your own Tailscale network show up under Your devices, at home or away, and link with one tap. The PC asks its own Tailscale program; an optional read-only Tailscale key works without it. Typing or scanning a code moved under Other ways to link.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.86.0/AniBox-1.86.0-windows.zip"
 }
