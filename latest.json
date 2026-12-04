@@ -1,9 +1,9 @@
 {
-  "version": "1.88.0",
-  "file": "AniBox-1.88.0-windows.zip",
-  "sha256": "45ab6079ea2f179b587b9ca6c5fd231890bd82252ca1b2d65fd571647695413f",
-  "size": 14245581,
+  "version": "1.89.0",
+  "file": "AniBox-1.89.0-windows.zip",
+  "sha256": "082a6caaaa29b7899c03e42d4f42912796f019c543a106cd1cc718adf3415528",
+  "size": 14263863,
   "date": "2026-12-04",
-  "notes": "Home video and Documentary library types: pick them per library in Settings → Library → Libraries to show (never guessed). Home videos are never looked up online, sort by date (newest first) and get info files for Plex with the date and the event; documentaries are looked up on TMDB like series and movies. Each gets a Library tab and a Home row. Also new: scans and long jobs show a percent, the step and the time left. Update the phone and Shield app to 0.58.0 too. Not tried on real folders yet.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.88.0/AniBox-1.88.0-windows.zip"
+  "notes": "Share with friends: share this PC with one friend's device as its own small link. Tick the libraries they may see, make a code (10 minutes, one device), and press Accept when it joins. They see none of your other devices or settings, and their watched marks stay theirs. Change or Remove it any time.\nShared with me: type a friend's code, then open their shows and play them here.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.89.0/AniBox-1.89.0-windows.zip"
 }
