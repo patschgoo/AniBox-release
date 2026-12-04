@@ -1,9 +1,9 @@
 {
-  "version": "1.83.0",
-  "file": "AniBox-1.83.0-windows.zip",
-  "sha256": "ab7f78c972c5dd58a4f2c1dc668ee07ead3c437b61b8b11b6805e80d8b31136d",
-  "size": 14186177,
+  "version": "1.84.0",
+  "file": "AniBox-1.84.0-windows.zip",
+  "sha256": "4e937c7ea5884763a148582cfc3126deaeb7efedd61ed13a8f3c6f69498894c9",
+  "size": 14208531,
   "date": "2026-12-04",
-  "notes": "Clean uninstall and reinstall. New: Settings → AniBox → Your data → Uninstall AniBox… removes all of AniBox's data and the program itself; folders on other drives and this PC's files in a shared Sync folder only with a tick, listed first. Leave the link, Reset and Uninstall tell your linked devices to forget this PC, so no ghost devices stay. A fresh PC no longer replays old match and lock decisions from other devices. A reinstalled device no longer counts toward Max linked devices twice; Always accept only works once this PC is linked; the library of the device that already has one keeps its id. Update your phone and Shield to AniBox for Android 0.53.0 too.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.83.0/AniBox-1.83.0-windows.zip"
+  "notes": "Uninstall follow-ups: Reset and Uninstall can remove an older Sync folder on a share (listed files, your tick); Move into this device's storage; linked devices not seen for 30 days are pointed out; Stop using a key keeper that is gone; a new copy that finds old AniBox data asks Keep it or Start fresh; to-do buttons for Plex, MyAnimeList, AniList and one-prompt firewall rule removal.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.84.0/AniBox-1.84.0-windows.zip"
 }
