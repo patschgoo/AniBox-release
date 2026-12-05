@@ -174,6 +174,10 @@ def main():
 
     # main: latest.json pointing at the release, the README, and no zips in the folder
     git("checkout", "-q", "-B", "main", "origin/main")
+    if best is not None and not (best[1]["version"] in found and release_exists("v" + best[1]["version"])):
+        # B14: a latest.json whose zip wasn't released (or whose release failed) never reaches main
+        print(f"The upload names {best[1]['version']}, but no zip for it was found and released: latest.json stays")
+        best = None
     if best is not None:
         ref, m = best
         if on_main_now.get("version") and vkey(m["version"]) < vkey(on_main_now["version"]):
