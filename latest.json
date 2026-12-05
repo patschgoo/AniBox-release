@@ -1,9 +1,9 @@
 {
-  "version": "1.91.1",
-  "file": "AniBox-1.91.1-windows.zip",
-  "sha256": "5b282fc8d9f4bf7cf571add0afff5e86b6502cfb873aaf26bc87f3165e508153",
-  "size": 14311746,
+  "version": "1.92.0",
+  "file": "AniBox-1.92.0-windows.zip",
+  "sha256": "ae7346ac77b26b41dd17fbfadac22a1c9fca05a5fde4be77ed565a0643727697",
+  "size": 14312511,
   "date": "2026-12-05",
-  "notes": "Fixes from your first device tests: the Kitsu check in Device tests asks the way AniBox really does, and the network test no longer waits 20 s for Windows' firewall while nothing is linked.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.91.1/AniBox-1.91.1-windows.zip"
+  "notes": "Film posters without a key: films matched through Wikidata now get the picture of their Wikipedia page. Free, no key.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.92.0/AniBox-1.92.0-windows.zip"
 }
