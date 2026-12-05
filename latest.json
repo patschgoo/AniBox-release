@@ -1,9 +1,9 @@
 {
-  "version": "1.90.0",
-  "file": "AniBox-1.90.0-windows.zip",
-  "sha256": "698da5bb29844c186061d5e39d90a3802a26f0aecee00e3e770fbd3935bfe0a1",
-  "size": 14301036,
+  "version": "1.91.0",
+  "file": "AniBox-1.91.0-windows.zip",
+  "sha256": "880e6ae660dc25fa57405c6eb7425d429e87045c83ac4d84cc04d1167082d60a",
+  "size": 14311499,
   "date": "2026-12-05",
-  "notes": "Fixes and ideas from the review of 5 Dec: safer sharing and linking (Check linking, simpler Devices and link, removed devices stay removed), renamed show folders keep locks and marks, undo follows locks and Ask first, Uninstall removes only AniBox's files, What AniBox wrote on your drives, Continue watching skips fillers, home video dates and Wrong date?. Share codes made with 1.89 must be made again.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.90.0/AniBox-1.90.0-windows.zip"
+  "notes": "Device tests in Settings → Tools and fixes: Drives, Library, Playback, Network and link, Online services, Memory and speed. Test everything makes one report to copy; it's also part of Test report from all devices. Addresses and names are taken out.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.91.0/AniBox-1.91.0-windows.zip"
 }
