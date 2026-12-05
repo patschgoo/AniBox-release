@@ -1,9 +1,9 @@
 {
-  "version": "1.89.0",
-  "file": "AniBox-1.89.0-windows.zip",
-  "sha256": "082a6caaaa29b7899c03e42d4f42912796f019c543a106cd1cc718adf3415528",
-  "size": 14263863,
-  "date": "2026-12-04",
-  "notes": "Share with friends: share this PC with one friend's device as its own small link. Tick the libraries they may see, make a code (10 minutes, one device), and press Accept when it joins. They see none of your other devices or settings, and their watched marks stay theirs. Change or Remove it any time.\nShared with me: type a friend's code, then open their shows and play them here.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.89.0/AniBox-1.89.0-windows.zip"
+  "version": "1.90.0",
+  "file": "AniBox-1.90.0-windows.zip",
+  "sha256": "698da5bb29844c186061d5e39d90a3802a26f0aecee00e3e770fbd3935bfe0a1",
+  "size": 14301036,
+  "date": "2026-12-05",
+  "notes": "Fixes and ideas from the review of 5 Dec: safer sharing and linking (Check linking, simpler Devices and link, removed devices stay removed), renamed show folders keep locks and marks, undo follows locks and Ask first, Uninstall removes only AniBox's files, What AniBox wrote on your drives, Continue watching skips fillers, home video dates and Wrong date?. Share codes made with 1.89 must be made again.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.90.0/AniBox-1.90.0-windows.zip"
 }
