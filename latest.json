@@ -1,9 +1,9 @@
 {
-  "version": "1.92.0",
-  "file": "AniBox-1.92.0-windows.zip",
-  "sha256": "ae7346ac77b26b41dd17fbfadac22a1c9fca05a5fde4be77ed565a0643727697",
-  "size": 14312511,
+  "version": "1.92.1",
+  "file": "AniBox-1.92.1-windows.zip",
+  "sha256": "73c3a80fbf8c179b4ce0654a6467079d4e1fda808b9a1eb3ee1fdf51208d9ba9",
+  "size": 14312793,
   "date": "2026-12-05",
-  "notes": "Film posters without a key: films matched through Wikidata now get the picture of their Wikipedia page. Free, no key.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.92.0/AniBox-1.92.0-windows.zip"
+  "notes": "Clearer online device test: TMDB says it's only used with your own key, and a slow Jikan says it only matters for filler marks.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.92.1/AniBox-1.92.1-windows.zip"
 }
