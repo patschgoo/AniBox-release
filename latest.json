@@ -1,9 +1,9 @@
 {
-  "version": "1.93.0",
-  "file": "AniBox-1.93.0-windows.zip",
-  "sha256": "c41635fae74751a82370cc509fe7a7a7609bb69bd3cd499ae0f08422af3fa6e8",
-  "size": 14317943,
+  "version": "1.94.0",
+  "file": "AniBox-1.94.0-windows.zip",
+  "sha256": "937fdb1b54b72c5100221cf0c85e3eced63a48b70e35565f545b98f721ef23be",
+  "size": 18397187,
   "date": "2026-12-06",
-  "notes": "Share my files by library: one tick per library, with Share all and Share none. Only ticked libraries play on your other devices; a library you add later starts unticked. If this PC already shared before, all its libraries stay ticked.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.93.0/AniBox-1.93.0-windows.zip"
+  "notes": "Safety fixes from the risk check. Update every device (Android 0.66.0 too) and link them again once, also links shared with friends: AniBox Link now uses standard encryption.\n- Update now installs only a version published on GitHub with a matching check value; a zip it can't check is refused.\n- AniBox Link uses standard, well-tested encryption (AES-GCM and X25519 from the cryptography library, now part of the package).\n- Removing a lost device also makes a new Share my files key and lists what else to change (drives' password, Plex, Tailscale).\n- A library from a linked device that is much smaller than yours is held back until you pick Take it or Keep mine.\n- Home networks: Share my files, the party page and the phone remote answer only on a home network. This is home, Home for now (1 hour, until tonight, 3 days) and a list with Remove.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.94.0/AniBox-1.94.0-windows.zip"
 }
