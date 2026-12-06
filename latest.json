@@ -1,9 +1,9 @@
 {
-  "version": "1.92.2",
-  "file": "AniBox-1.92.2-windows.zip",
-  "sha256": "3a84b2ab610cc930f0eb1ff0f95437743022bc00f2f61faabd5dfe8fd6b488c9",
-  "size": 14312993,
+  "version": "1.92.3",
+  "file": "AniBox-1.92.3-windows.zip",
+  "sha256": "920342789df47d55d5763359f06f335cf8e5a69de23e922108174cd9f8497d7e",
+  "size": 14314337,
   "date": "2026-12-06",
-  "notes": "Film posters from Wikipedia really come now: Wikipedia leaves film posters out unless asked for them. Films matched earlier are looked up again.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.92.2/AniBox-1.92.2-windows.zip"
+  "notes": "Test report from all devices: Copy all as text, and Copy this PC's debug info (Settings → Tools and fixes).",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.92.3/AniBox-1.92.3-windows.zip"
 }
