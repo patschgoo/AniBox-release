@@ -1,9 +1,9 @@
 {
-  "version": "1.92.4",
-  "file": "AniBox-1.92.4-windows.zip",
-  "sha256": "2369e4e38a15cbb442f62ecf7c0d18e01c46bd5f1f536f01705ace8d39bdf52a",
-  "size": 14316390,
+  "version": "1.93.0",
+  "file": "AniBox-1.93.0-windows.zip",
+  "sha256": "c41635fae74751a82370cc509fe7a7a7609bb69bd3cd499ae0f08422af3fa6e8",
+  "size": 14317943,
   "date": "2026-12-06",
-  "notes": "Linked libraries stay: a PC without library folders no longer writes an empty library that could replace a linked Shield's.\nCheck linking reads Windows' firewall much faster and no longer shows a false warning when Windows is only slow.\nDevice tests: Show names lists every show and film that wasn't identified, with the reason.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.92.4/AniBox-1.92.4-windows.zip"
+  "notes": "Share my files by library: one tick per library, with Share all and Share none. Only ticked libraries play on your other devices; a library you add later starts unticked. If this PC already shared before, all its libraries stay ticked.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.93.0/AniBox-1.93.0-windows.zip"
 }
