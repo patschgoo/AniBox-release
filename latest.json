@@ -1,9 +1,9 @@
 {
-  "version": "1.98.0",
-  "file": "AniBox-1.98.0-windows.zip",
-  "sha256": "c735ad6964d2072f481baada7953b2775dda84f034686a853146efd8f50c829a",
-  "size": 18425337,
+  "version": "1.99.0",
+  "file": "AniBox-1.99.0-windows.zip",
+  "sha256": "331c12bda3fc6b8be7eb5b37430f38cf347133e22f120b35ed63a4417d67d25e",
+  "size": 18431657,
   "date": "2026-12-07",
-  "notes": "The AniBox window opens wide (1280 × 860, centered) instead of narrow and tall, and remembers the size and place you leave it at.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.98.0/AniBox-1.98.0-windows.zip"
+  "notes": "Fixes from the look at every screen: Continue watching comes first on Home; Getting started ticks the phone/Shield step only once a device is really linked; Settings shows one short line per setting with How this works for the whole text (nothing cut with …); tidier show page (Part 1 of 3 with the progress, AniBox's player section, Why won't it play? button); First test moved to Settings → Tools and fixes; narrow windows keep the top bar and the Libraries table whole; plain messages when AniList or a description can't be reached; readable banners in the light theme.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.99.0/AniBox-1.99.0-windows.zip"
 }
