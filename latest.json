@@ -1,9 +1,9 @@
 {
-  "version": "1.103.0",
-  "file": "AniBox-1.103.0-windows.zip",
-  "sha256": "628b38e43de9f8a9281b97bc9b375c0da0f2f90a7d2ee0c3d4efac5eeef1370e",
-  "size": 18457850,
+  "version": "1.104.0",
+  "file": "AniBox-1.104.0-windows.zip",
+  "sha256": "f2967aa61648bcb9aa43678acaae0c828cede37a51b7a1ca43142157ded12fa6",
+  "size": 18460431,
   "date": "2026-12-07",
-  "notes": "TV recordings (.ts, .avi, .mpg) no longer silent on a Chromecast: their sound is made fresh as AAC.\nThe show's subtitle timing now also counts on the TV (Chromecast, CastApp TV, other TVs).\nA Chromecast shows the show's poster while loading and paused.\nEven loudness in Settings → Player.\nFind subtitles can make subtitles from speech (whisper.cpp on this PC, Windows).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.103.0/AniBox-1.103.0-windows.zip"
+  "notes": "Skip time under Settings → Player: back and forward jump 5, 10, 15, 30 or 60 seconds (player keys, the bar, the phone remote, the TV).\nHold Left or Right in the player to rewind or fast-forward, 2x up to 32x the longer you hold.\nHolding the bar's or the phone remote's buttons jumps again and again.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.104.0/AniBox-1.104.0-windows.zip"
 }
