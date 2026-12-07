@@ -1,9 +1,9 @@
 {
-  "version": "1.101.0",
-  "file": "AniBox-1.101.0-windows.zip",
-  "sha256": "bc4597ad6d8af7d24b75767eb6f5cd17a0a9d03f07e53babf7eda100ddc43f58",
-  "size": 18445121,
+  "version": "1.102.0",
+  "file": "AniBox-1.102.0-windows.zip",
+  "sha256": "8a9d061e489a4e2621de17a22c2981085674d7c077711a2029959ab34d335851",
+  "size": 18448381,
   "date": "2026-12-07",
-  "notes": "Your linked devices' libraries (the Shield's) now show in the PC's Library and play from there. Fixed: the PC never took anything from the Shield or a phone over AniBox Link.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.101.0/AniBox-1.101.0-windows.zip"
+  "notes": "Fixes from the plan-vs-code review: the Shield and phone keep locks, Ask first and hand matches; the PC keeps its own shows when a newer library arrives and still sends profiles, PINs, lists and collections without shows of its own; the test report from all devices has every device; Check linking says when a device runs another AniBox Link version; Leave renews the Share my files key. Goes with AniBox for Android 0.72.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.102.0/AniBox-1.102.0-windows.zip"
 }
