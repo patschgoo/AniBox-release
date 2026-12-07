@@ -1,9 +1,9 @@
 {
-  "version": "1.96.0",
-  "file": "AniBox-1.96.0-windows.zip",
-  "sha256": "f734ed387dd7348a9227e6772d9e2ea1a5968cebb5767980c33239c6b028709f",
-  "size": 18420768,
+  "version": "1.97.0",
+  "file": "AniBox-1.97.0-windows.zip",
+  "sha256": "fdd6e97741fd35677532dd199d56d7eb9ae36d29ab09ef3b37c383c877e2ba3e",
+  "size": 18423847,
   "date": "2026-12-07",
-  "notes": "Shared with, per library: Settings → Library has one choice per library, Only this PC, My devices or My devices + friends. It replaces the Share my files switch; an Only this PC library is no longer listed on your other linked devices. Settings → Phone → Sharing now only sums this up (folder picker under Advanced). Your current ticks carry over: ticked = My devices, shared with friends = My devices + friends. Update every device (Android 0.68.0 too); phones and the Shield show where each show plays from.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.96.0/AniBox-1.96.0-windows.zip"
+  "notes": "Tidier show pages: AniList link next to MyAnimeList, a Belongs to it shelf with the other seasons, OVAs and films, genres you can click, season and year menus in Discover, and the Library remembers its last tab.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.97.0/AniBox-1.97.0-windows.zip"
 }
