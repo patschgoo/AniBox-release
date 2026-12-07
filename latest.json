@@ -1,9 +1,9 @@
 {
-  "version": "1.94.0",
-  "file": "AniBox-1.94.0-windows.zip",
-  "sha256": "937fdb1b54b72c5100221cf0c85e3eced63a48b70e35565f545b98f721ef23be",
-  "size": 18397187,
-  "date": "2026-12-06",
-  "notes": "Safety fixes from the risk check. Update every device (Android 0.66.0 too) and link them again once, also links shared with friends: AniBox Link now uses standard encryption.\n- Update now installs only a version published on GitHub with a matching check value; a zip it can't check is refused.\n- AniBox Link uses standard, well-tested encryption (AES-GCM and X25519 from the cryptography library, now part of the package).\n- Removing a lost device also makes a new Share my files key and lists what else to change (drives' password, Plex, Tailscale).\n- A library from a linked device that is much smaller than yours is held back until you pick Take it or Keep mine.\n- Home networks: Share my files, the party page and the phone remote answer only on a home network. This is home, Home for now (1 hour, until tonight, 3 days) and a list with Remove.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.94.0/AniBox-1.94.0-windows.zip"
+  "version": "1.95.0",
+  "file": "AniBox-1.95.0-windows.zip",
+  "sha256": "79addfd693c4c8675c5bedd6b9c916423818488a87d9eff3ccffc73da9c25067",
+  "size": 18414872,
+  "date": "2026-12-07",
+  "notes": "Full test on every device: one step per home checklist item with Take me there, automatic checks (Check my setup, Check linking, device tests), Works / Problem / Skip, a Problem keeps the log, and one report with the device tests. Library → Tools → First test → Full test.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.95.0/AniBox-1.95.0-windows.zip"
 }
