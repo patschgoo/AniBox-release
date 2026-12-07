@@ -1,9 +1,9 @@
 {
-  "version": "1.95.1",
-  "file": "AniBox-1.95.1-windows.zip",
-  "sha256": "f2c1a43ec20b4637ebcd76a904df7a653b79f97ffe3dc06b3f33bf3d3a30adfd",
-  "size": 18416464,
+  "version": "1.96.0",
+  "file": "AniBox-1.96.0-windows.zip",
+  "sha256": "f734ed387dd7348a9227e6772d9e2ea1a5968cebb5767980c33239c6b028709f",
+  "size": 18420768,
   "date": "2026-12-07",
-  "notes": "Percent, the test running and the time left for Device tests and the Full test's automatic checks. Full test: a linked device that is off, or nothing linked yet, counts as skipped (not checked) instead of works.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.95.1/AniBox-1.95.1-windows.zip"
+  "notes": "Shared with, per library: Settings → Library has one choice per library, Only this PC, My devices or My devices + friends. It replaces the Share my files switch; an Only this PC library is no longer listed on your other linked devices. Settings → Phone → Sharing now only sums this up (folder picker under Advanced). Your current ticks carry over: ticked = My devices, shared with friends = My devices + friends. Update every device (Android 0.68.0 too); phones and the Shield show where each show plays from.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.96.0/AniBox-1.96.0-windows.zip"
 }
