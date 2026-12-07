@@ -1,9 +1,9 @@
 {
-  "version": "1.95.0",
-  "file": "AniBox-1.95.0-windows.zip",
-  "sha256": "79addfd693c4c8675c5bedd6b9c916423818488a87d9eff3ccffc73da9c25067",
-  "size": 18414872,
+  "version": "1.95.1",
+  "file": "AniBox-1.95.1-windows.zip",
+  "sha256": "f2c1a43ec20b4637ebcd76a904df7a653b79f97ffe3dc06b3f33bf3d3a30adfd",
+  "size": 18416464,
   "date": "2026-12-07",
-  "notes": "Full test on every device: one step per home checklist item with Take me there, automatic checks (Check my setup, Check linking, device tests), Works / Problem / Skip, a Problem keeps the log, and one report with the device tests. Library → Tools → First test → Full test.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.95.0/AniBox-1.95.0-windows.zip"
+  "notes": "Percent, the test running and the time left for Device tests and the Full test's automatic checks. Full test: a linked device that is off, or nothing linked yet, counts as skipped (not checked) instead of works.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.95.1/AniBox-1.95.1-windows.zip"
 }
