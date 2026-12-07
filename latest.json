@@ -1,9 +1,9 @@
 {
-  "version": "1.99.0",
-  "file": "AniBox-1.99.0-windows.zip",
-  "sha256": "331c12bda3fc6b8be7eb5b37430f38cf347133e22f120b35ed63a4417d67d25e",
-  "size": 18431657,
+  "version": "1.100.0",
+  "file": "AniBox-1.100.0-windows.zip",
+  "sha256": "11eb7da96075e4eef9ba817aa0f9dac1d9287c85122d45c188dafdb9eb828d21",
+  "size": 18434333,
   "date": "2026-12-07",
-  "notes": "Fixes from the look at every screen: Continue watching comes first on Home; Getting started ticks the phone/Shield step only once a device is really linked; Settings shows one short line per setting with How this works for the whole text (nothing cut with …); tidier show page (Part 1 of 3 with the progress, AniBox's player section, Why won't it play? button); First test moved to Settings → Tools and fixes; narrow windows keep the top bar and the Libraries table whole; plain messages when AniList or a description can't be reached; readable banners in the light theme.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.99.0/AniBox-1.99.0-windows.zip"
+  "notes": "The window really opens wide now and remembers its size and place. Check linking no longer says Fix this first about the firewall or a Public network while every device is reached. A PC without shows sends no empty library to your other devices. Only this PC libraries aren't named to the other devices. Device tests and this PC's debug info can be saved as files, and Tools and fixes has a Full test on this PC button.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.100.0/AniBox-1.100.0-windows.zip"
 }
