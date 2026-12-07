@@ -1,9 +1,9 @@
 {
-  "version": "1.100.0",
-  "file": "AniBox-1.100.0-windows.zip",
-  "sha256": "11eb7da96075e4eef9ba817aa0f9dac1d9287c85122d45c188dafdb9eb828d21",
-  "size": 18434333,
+  "version": "1.101.0",
+  "file": "AniBox-1.101.0-windows.zip",
+  "sha256": "bc4597ad6d8af7d24b75767eb6f5cd17a0a9d03f07e53babf7eda100ddc43f58",
+  "size": 18445121,
   "date": "2026-12-07",
-  "notes": "The window really opens wide now and remembers its size and place. Check linking no longer says Fix this first about the firewall or a Public network while every device is reached. A PC without shows sends no empty library to your other devices. Only this PC libraries aren't named to the other devices. Device tests and this PC's debug info can be saved as files, and Tools and fixes has a Full test on this PC button.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.100.0/AniBox-1.100.0-windows.zip"
+  "notes": "Your linked devices' libraries (the Shield's) now show in the PC's Library and play from there. Fixed: the PC never took anything from the Shield or a phone over AniBox Link.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.101.0/AniBox-1.101.0-windows.zip"
 }
