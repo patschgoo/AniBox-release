@@ -1,9 +1,9 @@
 {
-  "version": "1.97.0",
-  "file": "AniBox-1.97.0-windows.zip",
-  "sha256": "fdd6e97741fd35677532dd199d56d7eb9ae36d29ab09ef3b37c383c877e2ba3e",
-  "size": 18423847,
+  "version": "1.98.0",
+  "file": "AniBox-1.98.0-windows.zip",
+  "sha256": "c735ad6964d2072f481baada7953b2775dda84f034686a853146efd8f50c829a",
+  "size": 18425337,
   "date": "2026-12-07",
-  "notes": "Tidier show pages: AniList link next to MyAnimeList, a Belongs to it shelf with the other seasons, OVAs and films, genres you can click, season and year menus in Discover, and the Library remembers its last tab.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.97.0/AniBox-1.97.0-windows.zip"
+  "notes": "The AniBox window opens wide (1280 × 860, centered) instead of narrow and tall, and remembers the size and place you leave it at.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.98.0/AniBox-1.98.0-windows.zip"
 }
