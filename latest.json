@@ -1,9 +1,9 @@
 {
-  "version": "1.106.0",
-  "file": "AniBox-1.106.0-windows.zip",
-  "sha256": "9c5ec0a91b281dbd427cec6c3f1f23edf294ce3106651cd1cea28243a3ebdf43",
-  "size": 18467566,
+  "version": "1.107.0",
+  "file": "AniBox-1.107.0-windows.zip",
+  "sha256": "3b2167a895ba23c43b9cfdd4257f7fb52de68009dc84e9f1f48093c1a82a6b45",
+  "size": 18471648,
   "date": "2026-12-08",
-  "notes": "Share with friends: a new share ends after 30 days unless you pick otherwise, and reminds you to share only videos you own or may share.\nTest report from all devices: phones and TVs add theirs only with Share reports with my devices on (AniBox for Android 0.77).\nCasting to CastApp TV (4.11): the TV asks once before AniBox casts; press Allow always.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.106.0/AniBox-1.106.0-windows.zip"
+  "notes": "Only this device now also holds against the drive password: shows in a folder another device keeps to itself aren't listed or played on this PC. A library set to Only this PC is taken at once by your other devices instead of being held back. Speech models for subtitles from speech are checked by SHA-256.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.107.0/AniBox-1.107.0-windows.zip"
 }
