@@ -1,9 +1,9 @@
 {
-  "version": "1.107.0",
-  "file": "AniBox-1.107.0-windows.zip",
-  "sha256": "3b2167a895ba23c43b9cfdd4257f7fb52de68009dc84e9f1f48093c1a82a6b45",
-  "size": 18471648,
+  "version": "1.108.0",
+  "file": "AniBox-1.108.0-windows.zip",
+  "sha256": "b44cf09a52b96c3abd75a8c7a5040f2a637fc9bf655d7c746955a20986784314",
+  "size": 18474283,
   "date": "2026-12-08",
-  "notes": "Only this device now also holds against the drive password: shows in a folder another device keeps to itself aren't listed or played on this PC. A library set to Only this PC is taken at once by your other devices instead of being held back. Speech models for subtitles from speech are checked by SHA-256.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.107.0/AniBox-1.107.0-windows.zip"
+  "notes": "Old update files cleaned up: after an update starts fine, AniBox removes its update zip and older ones from Downloads by itself (listed under History). Tidy up has Remove all old update files, with how much space it frees. Only AniBox update files are ever removed.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.108.0/AniBox-1.108.0-windows.zip"
 }
