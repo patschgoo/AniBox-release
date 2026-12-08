@@ -1,9 +1,9 @@
 {
-  "version": "1.104.0",
-  "file": "AniBox-1.104.0-windows.zip",
-  "sha256": "f2967aa61648bcb9aa43678acaae0c828cede37a51b7a1ca43142157ded12fa6",
-  "size": 18460431,
-  "date": "2026-12-07",
-  "notes": "Skip time under Settings → Player: back and forward jump 5, 10, 15, 30 or 60 seconds (player keys, the bar, the phone remote, the TV).\nHold Left or Right in the player to rewind or fast-forward, 2x up to 32x the longer you hold.\nHolding the bar's or the phone remote's buttons jumps again and again.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.104.0/AniBox-1.104.0-windows.zip"
+  "version": "1.105.0",
+  "file": "AniBox-1.105.0-windows.zip",
+  "sha256": "bf3a7b6db8205d98916664b2b4f9041b5afcdb3573c2d57c66fb4aef8eebca19",
+  "size": 18466718,
+  "date": "2026-12-08",
+  "notes": "Holding Left or Right in the player now really rewinds or fast-forwards faster and faster.\nOn a Chromecast, picture, sound and subtitles start together after you resume or jump.\nYour subtitle timing per show now also works for picture subtitles and for subtitles inside the file on every TV.\nA linked device that is off no longer holds up Play, and German texts for the newest settings.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.105.0/AniBox-1.105.0-windows.zip"
 }
