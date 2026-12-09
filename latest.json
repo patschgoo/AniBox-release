@@ -1,9 +1,9 @@
 {
-  "version": "1.108.0",
-  "file": "AniBox-1.108.0-windows.zip",
-  "sha256": "b44cf09a52b96c3abd75a8c7a5040f2a637fc9bf655d7c746955a20986784314",
-  "size": 18474283,
-  "date": "2026-12-08",
-  "notes": "Old update files cleaned up: after an update starts fine, AniBox removes its update zip and older ones from Downloads by itself (listed under History). Tidy up has Remove all old update files, with how much space it frees. Only AniBox update files are ever removed.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.108.0/AniBox-1.108.0-windows.zip"
+  "version": "1.109.0",
+  "file": "AniBox-1.109.0-windows.zip",
+  "sha256": "1ad02fa29e41bab7917ff12b008e7721561ec2ed2177817889a3dd9f2be6acf5",
+  "size": 18474563,
+  "date": "2026-12-09",
+  "notes": "Settings → AniBox → About now says who made AniBox: Made by patschgo (German: Erstellt von patschgo), in light purple under the version.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.109.0/AniBox-1.109.0-windows.zip"
 }
