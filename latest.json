@@ -1,9 +1,9 @@
 {
-  "version": "1.109.0",
-  "file": "AniBox-1.109.0-windows.zip",
-  "sha256": "1ad02fa29e41bab7917ff12b008e7721561ec2ed2177817889a3dd9f2be6acf5",
-  "size": 18474563,
+  "version": "1.110.0",
+  "file": "AniBox-1.110.0-windows.zip",
+  "sha256": "c17e9e8589541c2255fc27dc3c5bd8cd2ff6e81c799c43cdae38f67f85508cf6",
+  "size": 18477582,
   "date": "2026-12-09",
-  "notes": "Settings → AniBox → About now says who made AniBox: Made by patschgo (German: Erstellt von patschgo), in light purple under the version.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.109.0/AniBox-1.109.0-windows.zip"
+  "notes": "Updates by themselves: AniBox downloads a new version in the background and puts it in place without a question when you close AniBox (Settings → AniBox → Updates → Install updates by themselves, on by default). The next start is the new version. Update now still updates at once. This update itself still goes in the usual way (Download, then Update now).",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.110.0/AniBox-1.110.0-windows.zip"
 }
