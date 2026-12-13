@@ -1,9 +1,9 @@
 {
-  "version": "1.112.1",
-  "file": "AniBox-1.112.1-windows.zip",
-  "sha256": "444120fc52f995c2059eb877409fe35025eadc03d92b76c04d39933885d9597f",
-  "size": 18609315,
+  "version": "1.113.0",
+  "file": "AniBox-1.113.0-windows.zip",
+  "sha256": "4c4aaafc353a918a093d5f5fa7d1d2447d5a2169e847790cdbf712605a8c6209",
+  "size": 18613512,
   "date": "2026-12-13",
-  "notes": "In German the window now uses one word for each term, as you picked: Bibliothek (Library), Auf dem TV abspielen (Play on TV), Werkzeuge und Reparaturen (Tools and fixes) and Zuerst fragen (Ask first).",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.112.1/AniBox-1.112.1-windows.zip"
+  "notes": "AniBox 1.113.0: AniBox now asks its own questions (in its own look, Cancel first, Esc cancels) instead of the browser's grey confirm boxes. Under the hood: a tidier structure (the library engine is part of the app now, safer file writes, size limits for logs), no change you should notice. Goes with AniBox for Android 0.87.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.113.0/AniBox-1.113.0-windows.zip"
 }
