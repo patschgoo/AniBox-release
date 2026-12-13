@@ -1,9 +1,9 @@
 {
-  "version": "1.112.0",
-  "file": "AniBox-1.112.0-windows.zip",
-  "sha256": "ca4dd8c213d3e2a776d8c96dcdf002b70e8aad47f867a93034789043cff7eb53",
-  "size": 18609163,
-  "date": "2026-12-12",
-  "notes": "Kids lock: any grown-up's PIN to leave a kids profile, a minute's wait after 5 wrong PINs, back to Kids by itself, age limit, bedtime and daily limit over all devices, ask a grown-up for a show, PIN notes. Also every fix from the V6 audit (planned as 1.111.0): Device test (10 steps) with updates paused, restores keep every protection, un-marks stay, the window fully in German, lock icons, Libraries to show table.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.112.0/AniBox-1.112.0-windows.zip"
+  "version": "1.112.1",
+  "file": "AniBox-1.112.1-windows.zip",
+  "sha256": "444120fc52f995c2059eb877409fe35025eadc03d92b76c04d39933885d9597f",
+  "size": 18609315,
+  "date": "2026-12-13",
+  "notes": "In German the window now uses one word for each term, as you picked: Bibliothek (Library), Auf dem TV abspielen (Play on TV), Werkzeuge und Reparaturen (Tools and fixes) and Zuerst fragen (Ask first).",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.112.1/AniBox-1.112.1-windows.zip"
 }
