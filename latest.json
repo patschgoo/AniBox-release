@@ -1,9 +1,9 @@
 {
-  "version": "1.114.0",
-  "file": "AniBox-1.114.0-windows.zip",
-  "sha256": "b8bd5bcf61497103dc6f16c849e1e90fb0250819971d4a5bb56fdbc89a428548",
-  "size": 18687361,
+  "version": "1.115.0",
+  "file": "AniBox-1.115.0-windows.zip",
+  "sha256": "5cf73021abbc0df8fbf525016b398eac6b6c0c49398a02948c072c4004c229de",
+  "size": 18689829,
   "date": "2026-12-26",
-  "notes": "AniBox 1.114.0: twelve fixes. Big franchise groups are split properly. In German, about 2,100 messages that were still English are translated, and names of shows, folders and libraries stay as they are. Kids profiles: no setup steps, news, Channels or What's missing, and the kid's own profile page opens. Install the update asks first while an episode plays. A folder counts as anime only when at least half of its shows are (set a mixed folder by hand in Settings → Libraries to show). Layout fixes on Home, show pages and empty posters. Goes with AniBox for Android 0.88.0 and CastApp 4.16.0.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.114.0/AniBox-1.114.0-windows.zip"
+  "notes": "AniBox Link: devices that were away or switched off for a long time find each other again much sooner, without Tailscale. A new internet address after a router restart is noticed within minutes. Update the phone and the Shield to 0.89.0 too. Nothing needs linking again.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.115.0/AniBox-1.115.0-windows.zip"
 }
