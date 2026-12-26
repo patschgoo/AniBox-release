@@ -1,9 +1,9 @@
 {
-  "version": "1.113.0",
-  "file": "AniBox-1.113.0-windows.zip",
-  "sha256": "4c4aaafc353a918a093d5f5fa7d1d2447d5a2169e847790cdbf712605a8c6209",
-  "size": 18613512,
-  "date": "2026-12-13",
-  "notes": "AniBox 1.113.0: AniBox now asks its own questions (in its own look, Cancel first, Esc cancels) instead of the browser's grey confirm boxes. Under the hood: a tidier structure (the library engine is part of the app now, safer file writes, size limits for logs), no change you should notice. Goes with AniBox for Android 0.87.0.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.113.0/AniBox-1.113.0-windows.zip"
+  "version": "1.114.0",
+  "file": "AniBox-1.114.0-windows.zip",
+  "sha256": "b8bd5bcf61497103dc6f16c849e1e90fb0250819971d4a5bb56fdbc89a428548",
+  "size": 18687361,
+  "date": "2026-12-26",
+  "notes": "AniBox 1.114.0: twelve fixes. Big franchise groups are split properly. In German, about 2,100 messages that were still English are translated, and names of shows, folders and libraries stay as they are. Kids profiles: no setup steps, news, Channels or What's missing, and the kid's own profile page opens. Install the update asks first while an episode plays. A folder counts as anime only when at least half of its shows are (set a mixed folder by hand in Settings → Libraries to show). Layout fixes on Home, show pages and empty posters. Goes with AniBox for Android 0.88.0 and CastApp 4.16.0.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.114.0/AniBox-1.114.0-windows.zip"
 }
