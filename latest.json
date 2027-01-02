@@ -1,9 +1,9 @@
 {
-  "version": "1.115.0",
-  "file": "AniBox-1.115.0-windows.zip",
-  "sha256": "5cf73021abbc0df8fbf525016b398eac6b6c0c49398a02948c072c4004c229de",
-  "size": 18689829,
-  "date": "2026-12-26",
-  "notes": "AniBox Link: devices that were away or switched off for a long time find each other again much sooner, without Tailscale. A new internet address after a router restart is noticed within minutes. Update the phone and the Shield to 0.89.0 too. Nothing needs linking again.",
-  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.115.0/AniBox-1.115.0-windows.zip"
+  "version": "1.116.0",
+  "file": "AniBox-1.116.0-windows.zip",
+  "sha256": "10815edceb81df950433c1ea410396b5c5e9184485a07a3838415cb7b4e9d5d6",
+  "size": 18693571,
+  "date": "2027-01-02",
+  "notes": "- Opening AniBox is much faster: a few seconds instead of up to half a minute.\n- A new PC shares its first scan with your other devices right away, without a restart.\n- Linking: a PC with Wi-Fi and cable isn't taken for two devices any more, a renamed PC's old name goes away, and two PCs with the same name no longer hide each other.\n- A video that can't be opened now says so instead of staying at 0:00.\n- The light look: the Continue watching card without a picture is readable. The Watched mark no longer covers the lock.\n- More German texts, and the top bar fits with larger text.",
+  "url": "https://github.com/patschgoo/AniBox-release/releases/download/v1.116.0/AniBox-1.116.0-windows.zip"
 }
